@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-10T22:08:50.875907+00:00",
+  "generated_at": "2026-12-11T23:06:37.384908+00:00",
   "count": 112,
   "sources_queried": 67,
   "translated": 0,
   "items": [
     {
-      "title": "โรงเรียนเอกชนไม่ได้ถูกห้ามไม่ให้จัดการเรียนการสอนหลักสูตรนานาชาติ - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Eanp2WS1fVVFpQUhPUzF4bnhUTkpyRXpHM1RiY3FZd0d6dVZrdWFPRWVjcHpHMVZ3TzRISjRrZTNuWGZpVEZEcS0xNXozSnZySFJFZzI1YzJTRkhVV0U0V21tLXIxdFVkY1BrU3BvSHpsd2dJMDBVeEF6aTlUUVU?oc=5",
-      "pub_date": "2026-12-07T23:30:52+00:00",
-      "pub_ts": 1796686252,
-      "source": "Vietnam.vn",
+      "title": "วันพุธที่ 9 ธันวาคม พ.ศ. 2569 ผู้บริหารสภาการศึกษาคาทอลิกฯ - สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVkswVjdaejRJRTVKODByX2RZZ3FYWFc0dVlXaEZLZjhpUlUtVV91Q0t2aWl2dzlIX1VyM1FVZldxRzRPU1hEcUtZbXVidjRORnJMa3ROSGpGSHJab0tLYkFkNllpNm5VTENGazNSMEVhMVJ2U0ZpWXVkXzZjVDY0Nnl4UHJKQmkza2RYZ09hc2M1MFFmU3BTaHBwYVBWcUU5Sl9KRkUwVEYwZ3N3eTB2V2xhcTQ1WUJxb2dSTUFZdlBVSmhYbjAwUUhOdlZiOW9KMzBLRHc3WmNiZ0pPY2F2NmRNeHFja0VVdHc?oc=5",
+      "pub_date": "2026-12-11T09:33:05+00:00",
+      "pub_ts": 1796981585,
+      "source": "สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย",
       "lang": "th",
-      "tag": "private-edu",
-      "query": "\"โรงเรียนเอกชน\"",
-      "summary": "โรงเรียนเอกชนไม่ได้ถูกห้ามไม่ให้จัดการเรียนการสอนหลักสูตรนานาชาติ&nbsp;&nbsp;Vietnam.vn",
+      "tag": "catholic-edu",
+      "query": "site:catholic-education.or.th",
+      "summary": "วันพุธที่ 9 ธันวาคม พ.ศ. 2569 ผู้บริหารสภาการศึกษาคาทอลิกฯ&nbsp;&nbsp;สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย",
       "relevance": 205,
       "audiences": [
-        "private-edu",
-        "teachers"
+        "administrators",
+        "catholic-edu"
       ],
-      "title_th": "โรงเรียนเอกชนไม่ได้ถูกห้ามไม่ให้จัดการเรียนการสอนหลักสูตรนานาชาติ - Vietnam.vn"
+      "title_th": "วันพุธที่ 9 ธันวาคม พ.ศ. 2569 ผู้บริหารสภาการศึกษาคาทอลิกฯ - สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย"
     },
     {
       "title": "🤝 บริษัท พีพีพีมิวสิคกรุ๊ป เข้าพบขอบคุณสภาการศึกษาคาทอลิกฯ - สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย",
@@ -53,6 +53,23 @@
         "catholic-edu"
       ],
       "title_th": "✨ คณะผู้บริหารโรงแรมเอเชีย พัทยา เข้าพบเลขาธิการสภาการศึกษาคาทอลิกแห่งประเทศไทย - สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย"
+    },
+    {
+      "title": "โรงเรียนเอกชนไม่ได้ถูกห้ามไม่ให้จัดการเรียนการสอนหลักสูตรนานาชาติ - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Eanp2WS1fVVFpQUhPUzF4bnhUTkpyRXpHM1RiY3FZd0d6dVZrdWFPRWVjcHpHMVZ3TzRISjRrZTNuWGZpVEZEcS0xNXozSnZySFJFZzI1YzJTRkhVV0U0V21tLXIxdFVkY1BrU3BvSHpsd2dJMDBVeEF6aTlUUVU?oc=5",
+      "pub_date": "2026-12-07T23:30:52+00:00",
+      "pub_ts": 1796686252,
+      "source": "Vietnam.vn",
+      "lang": "th",
+      "tag": "gov-edu",
+      "query": "\"กระทรวงศึกษาธิการ\"",
+      "summary": "โรงเรียนเอกชนไม่ได้ถูกห้ามไม่ให้จัดการเรียนการสอนหลักสูตรนานาชาติ&nbsp;&nbsp;Vietnam.vn",
+      "relevance": 195,
+      "audiences": [
+        "private-edu",
+        "teachers"
+      ],
+      "title_th": "โรงเรียนเอกชนไม่ได้ถูกห้ามไม่ให้จัดการเรียนการสอนหลักสูตรนานาชาติ - Vietnam.vn"
     },
     {
       "title": "Goa Catholic Schools Use Art and Media to Promote Human Dignity in AI Era - Radio Veritas Asia",
@@ -106,9 +123,9 @@
     },
     {
       "title": "ห้องสมุดสภาพระสังฆราชคาทอลิก - CBCT Library",
-      "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOenViVUo5OXBJYmx6UGFFMEU3ZUJkbmZmeGJLeWFfcV92MGR5TVlzMm10Uk45d3RpZWFtczFaajlJTDZnb2o0VkhaNC1Ja2VlS05rYmhnTG9MblpOcGNJYlEwTXlhMVRLdUt2ak5TTTlMc3lET3VKSVdXd3NNSTFCbkdKaUNHbzExTzVLcXkxbG9JbW1Yb0g0SDFFdUVSbWhBWFJVaWZiMDYxTE85ZVAxZjFQTjJ6a00xM3o1NDZsMWRiTExZQzJ5VjZJSUdFVWRNUjMtMGw3amdLSE1aamVCOWR0UDFvbGFhOEh4WWlWaFNUZ2VYNF9QZkQwVmstQnBqYm1rNk9LT0g4QWNjbmkydWJ3dU4waE1aM0hFdGZyNmdtUS1WYTlOOHlYemRLZzM1anFRSGJpVlJFcFZWTmQzREViMm1kUV9nSHVyZVhURTNyQmZWT1BSMGY4U0wyRkVTR0F2Z0xTMXdTc0lST1RTNnhjNDlrUmhCWWc?oc=5",
-      "pub_date": "2026-12-09T00:25:50+00:00",
-      "pub_ts": 1796775950,
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZExUYVkxUFNqRndBbVoxRkZsSndRMDE5LXFyRkdwZnU4aXVDVFZwV1EyTHd6OHdmdjBNMnpWcWNqczZwdVpPdXdFVDdxNVJpaE9ZNDhjVXd5QS0xZzVBUUYzMGg4V1lKdmVUWVBFazV5THVGWXFNdk43bnlTZ01oOURiTkdQWW9xRGNJ?oc=5",
+      "pub_date": "2026-12-10T13:51:59+00:00",
+      "pub_ts": 1796910719,
       "source": "CBCT Library",
       "lang": "th",
       "tag": "catholic-media",
@@ -122,20 +139,20 @@
       "title_th": "ห้องสมุดสภาพระสังฆราชคาทอลิก - CBCT Library"
     },
     {
-      "title": "เสริมขวัญกำลังใจ! ผบช.ศ. รับมอบปลากระป๋องจากหลักสูตร บตส. รุ่นที่ 61 - เดลินิวส์",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5za2hwVHFlVmVBdUx2cEpEZnhWRHlTZ1Y1OGswc2ZjbVZWTkY4VmxiYmN6ckRPQ1d4R1BGVExrWXBlODQzWU5sX0U4UFMtcTNNVVdN?oc=5",
-      "pub_date": "2026-12-10T17:23:37+00:00",
-      "pub_ts": 1796923417,
+      "title": "‘ราชมงคลพระนคร’ เปิดอบรมหลักสูตรไกล่เกลี่ยข้อพิพาท รุ่น 5 - เดลินิวส์",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tWWtPNlZZUUVsOElZVEpYamdxeHB4Uk1rOTdfQURVbEc0dkpHSUpTUFBkRlk0YVBmeXNCTm9aSlBYcTJJeWN6N210QlRJNlBkYzRF?oc=5",
+      "pub_date": "2026-12-11T12:42:00+00:00",
+      "pub_ts": 1796992920,
       "source": "เดลินิวส์",
       "lang": "th",
       "tag": "gov-edu",
       "query": "site:dailynews.co.th การศึกษา",
-      "summary": "เสริมขวัญกำลังใจ! ผบช.ศ. รับมอบปลากระป๋องจากหลักสูตร บตส. รุ่นที่ 61&nbsp;&nbsp;เดลินิวส์",
+      "summary": "‘ราชมงคลพระนคร’ เปิดอบรมหลักสูตรไกล่เกลี่ยข้อพิพาท รุ่น 5&nbsp;&nbsp;เดลินิวส์",
       "relevance": 180,
       "audiences": [
         "alumni"
       ],
-      "title_th": "เสริมขวัญกำลังใจ! ผบช.ศ. รับมอบปลากระป๋องจากหลักสูตร บตส. รุ่นที่ 61 - เดลินิวส์"
+      "title_th": "‘ราชมงคลพระนคร’ เปิดอบรมหลักสูตรไกล่เกลี่ยข้อพิพาท รุ่น 5 - เดลินิวส์"
     },
     {
       "title": "หลักสูตร วชส.3 ปันน้ำใจสู่ภาคเหนือ ส่งต่อความช่วยเหลือเด็ก-ผู้ประสบภัยหนาว กิจกรรม CSR ครั้งที่ 4 - www.thairath.co.th",
@@ -156,8 +173,8 @@
     {
       "title": "Dans la Vienne, les associations APSA et Larnay Sagesse fusionnent pour mieux prendre en charge le handicap - ici.fr",
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeEFtdFpmeVVaZDN0ZG42cTN0NlAzWWxMcVpab1BDak1OMVdfRDdELUNwakhGUElhRkJPU19ScWJoSmFlYkpEcXF5RmdPYjdZUTdGY29WR3V1UnA3NDhxMTNvbUg0dlVLVUJKU3RZVXF0SXZQR2lCWFNneFRRQ0lZVkpkeXNMU25lLU5IVDUtaG5QMERDRmJQc0o1RmZEdHNWaXdrdjdzbXVFUm1vUXRhRFpaUlpHeDN5ZHNpOW5vUDN5RkUtQ28tUU5Pc0tZVUYzUzhfRlZRbjZmeFM3MGw5VVlCbVFGdVpBbVlLekctLWVyU3NwMzVybDRSVQ?oc=5",
-      "pub_date": "2026-12-03T05:32:30+00:00",
-      "pub_ts": 1796275950,
+      "pub_date": "2026-12-03T08:00:00+00:00",
+      "pub_ts": 1796284800,
       "source": "ici.fr",
       "lang": "fr",
       "tag": "fdls-sisters",
@@ -370,22 +387,6 @@
       "title_th": "สสอท. ฉลอง 49 ปี ผนึกกำลังอุดมศึกษาเอกชนและ อว. ขับเคลื่อนอนาคตไทย - แนวหน้า"
     },
     {
-      "title": "SPUสาขาการแสดง ได้รางวัลจาก สสอท. - Sripatum University",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNM0hqTklOOGR1UmxSQW42bTFRd2JyVjhOU000MWNwNVQ0QTZuSVhqYTlzUWZsZTRkNEZ5WkZtMk13T05JbFN0ZllaNFpUaFNOU1ZFUzd3QktqMUhPVlQ1VXVsZ0kyQUIzQnUyZTQwOUpyTmxtQ21YeEhVd1N4RXpUN2lXWW5FYllCZXBqNm5QRExneS1VUFFFZC0tTVhXMHBndmtGT2Fud2FSNklRdjJ2c2IyV19GUlhpOVFVWUFhUHVjekVsVmo1V0lGV1NwbjhLMDlJa1VobWIzX2ZQQ0lpdWFlVGh3cFpOaUstb3hoc0hHQVVPVkxFQlpVc1B0bDlOY1dyQ1pvT1lZem1QZ0tYa2dMZ1pCc0dGYkpTZWJnSnRIa2xZQzRKaFRGVTU1V05JdTU4SFR1QWVZbWRybS15MkZWZF9SWVJFRWxtMk5Uem1xLWdNUldUQVk0T3o?oc=5",
-      "pub_date": "2026-11-19T08:00:00+00:00",
-      "pub_ts": 1795075200,
-      "source": "Sripatum University",
-      "lang": "th",
-      "tag": "private-edu",
-      "query": "\"สสอท.\"",
-      "summary": "SPUสาขาการแสดง ได้รางวัลจาก สสอท.&nbsp;&nbsp;Sripatum University",
-      "relevance": 175,
-      "audiences": [
-        "private-edu"
-      ],
-      "title_th": "SPUสาขาการแสดง ได้รางวัลจาก สสอท. - Sripatum University"
-    },
-    {
       "title": "ม.กรุงเทพ สร้างชื่อระดับชาติ นศ.-อาจารย์ คว้า 3 รางวัล สสอท. - Workpoint TV",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DRFo3d1NILUFnQU42em1UTjBHMmtZek5XRm5DbmU2VEVQOVktNTVQVWVRQWhBQVNLT0VDdVR5ZGppMDFibzBJazBhM3ZKOGk3NkpPUEhuTQ?oc=5",
       "pub_date": "2026-11-19T08:00:00+00:00",
@@ -400,23 +401,6 @@
         "private-edu"
       ],
       "title_th": "ม.กรุงเทพ สร้างชื่อระดับชาติ นศ.-อาจารย์ คว้า 3 รางวัล สสอท. - Workpoint TV"
-    },
-    {
-      "title": "SPU SE ขอแสดงความยินดี “ดร.พีรยา สุขกิจเจ” รับรางวัลบุคลากรดีเด่น สสอท. ด้านกิจการนักศึกษา ประเภทผู้บริหาร ปีการศึกษา 2569 - คณะการสร้างเจ้าของธุรกิจ - Sripatum University",
-      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNa3hxa3dXcllUUjVla0g1S3NQMWdBUC12NDE2WVItWjB4YlZmOGxFZm9ES1JQWGVldm9vNVlFbU5xSUR3WnZ0c1E3YTh2Vl9kRDcxRFhUZW9Ta00ydEExM0piRG1YUXA4THZSM3BGU0xKbnVmdkRNOWl5UlJIOVA3RkJOSzJKMmlIQXV5ODVkci1uWlBDS3JOeURtWUdFcjNxTHlLUWNaUmZQdE04bHA3S3NmazB0RXNGZWgwNlJBTWxudl83STNqWnZlYzZvajN6VTZhcWl3VmJ4cHNsXzBISVc4N1lCSlZvdHoweHViZHdTdWdLYjh4X29RbXpUR21WVm9UVFZpMnc2UnUzLWZ5ZTlrOVkxc3czX0c2WHBkblhKTFhyVHpmWG9GdGVYbGM0dzE1X2MxaThsV1dSMHdac2hnSjNEU091TW5OMENR?oc=5",
-      "pub_date": "2026-11-16T05:13:00+00:00",
-      "pub_ts": 1794805980,
-      "source": "Sripatum University",
-      "lang": "th",
-      "tag": "private-edu",
-      "query": "\"สสอท.\"",
-      "summary": "SPU SE ขอแสดงความยินดี “ดร.พีรยา สุขกิจเจ” รับรางวัลบุคลากรดีเด่น สสอท. ด้านกิจการนักศึกษา ประเภทผู้บริหาร ปีการศึกษา 2569 - คณะการสร้างเจ้าของธุรกิจ&nbsp;&nbsp;Sripatum University",
-      "relevance": 175,
-      "audiences": [
-        "administrators",
-        "private-edu"
-      ],
-      "title_th": "SPU SE ขอแสดงความยินดี “ดร.พีรยา สุขกิจเจ” รับรางวัลบุคลากรดีเด่น สสอท. ด้านกิจการนักศึกษา ประเภทผู้บริหาร ปีการศึกษา 2569 - คณะการสร้างเจ้าของธุรกิจ - Sripatum University"
     },
     {
       "title": "📖“Drawing New Maps of Hope: Walking Together as Educators for Peace and Reconciliation” - สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย",
@@ -435,6 +419,23 @@
       "title_th": "📖“Drawing New Maps of Hope: Walking Together as Educators for Peace and Reconciliation” - สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย"
     },
     {
+      "title": "เด็กชายที่ปลอมตัวเป็นหนังสือ, ดอกไม้และอื่นๆ - CBCT Library",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6dnB3dTRRamRjOTBPWlNzZFhpbWxoRHBfckZnXzAtUXZGSENld25id0Z3bHp6SHl5cnBLVk80WUlmMWM2WlJSMjdJZUgwUVBDQXhrSWNUZFpISngzU2pScDZXQUNNOWxBWW4xNHlSUmU?oc=5",
+      "pub_date": "2026-11-25T03:53:21+00:00",
+      "pub_ts": 1795578801,
+      "source": "CBCT Library",
+      "lang": "th",
+      "tag": "catholic-media",
+      "query": "site:cbct.or.th",
+      "summary": "เด็กชายที่ปลอมตัวเป็นหนังสือ, ดอกไม้และอื่นๆ&nbsp;&nbsp;CBCT Library",
+      "relevance": 172,
+      "audiences": [
+        "catholic-edu",
+        "catholic-media"
+      ],
+      "title_th": "เด็กชายที่ปลอมตัวเป็นหนังสือ, ดอกไม้และอื่นๆ - CBCT Library"
+    },
+    {
       "title": "พระคัมภีร์ ภาคพันธสัญญาใหม่ - CBCT Library",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZNnlxLUF6LUVPZlRvcFUxUGw1MVhFbWRYRElqdnZvVGl0M1hhWjByaHJnaWlDUFhqMkdEckl1bVVKbHRLVTBvOGY0Nm8yeldsWDlya3RQWkpiQ0p3RHRLN1dmdGtNMXFSVWlRMm9qbVZrUQ?oc=5",
       "pub_date": "2026-11-25T00:25:48+00:00",
@@ -450,6 +451,23 @@
         "catholic-media"
       ],
       "title_th": "พระคัมภีร์ ภาคพันธสัญญาใหม่ - CBCT Library"
+    },
+    {
+      "title": "5 ทศวรรษมารีสวรรค์ สู่อ้อมหัตถ์พระหฤทัย 1969-2019 - CBCT Library",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xSEZ1a0ljcHF1Vi1RZ1l1M2xjczljcjlsdXpNMzdoTzd3VDQ1MkstOGRHYWViZlpkcDlBb2I2WnB4VjlHS1NsaVBEcUpmMUZydWgtUHpueTFzUkNhR29TTzBLbG9MemJLVTlTWjdfUlVSdw?oc=5",
+      "pub_date": "2026-11-23T19:41:20+00:00",
+      "pub_ts": 1795462880,
+      "source": "CBCT Library",
+      "lang": "th",
+      "tag": "catholic-media",
+      "query": "site:cbct.or.th",
+      "summary": "5 ทศวรรษมารีสวรรค์ สู่อ้อมหัตถ์พระหฤทัย 1969-2019&nbsp;&nbsp;CBCT Library",
+      "relevance": 172,
+      "audiences": [
+        "catholic-edu",
+        "catholic-media"
+      ],
+      "title_th": "5 ทศวรรษมารีสวรรค์ สู่อ้อมหัตถ์พระหฤทัย 1969-2019 - CBCT Library"
     },
     {
       "title": "อนุสรณ์ โอกาสเปิดและเสก วัดพระนางมารีอาปฏิสนธินิรมล เตยใหญ่ 16 ธันวาคม 2000 - CBCT Library",
@@ -574,6 +592,238 @@
       "title_th": "‘เซนต์คาเบรียล’ ก้าวสู่การศึกษานานาชาติ เปิดตัว ‘SG International’ สร้างผู้เรียนพร้อมสู่โลกอนาคต - มติชนออนไลน์"
     },
     {
+      "title": "กระทรวงศึกษาธิการและการฝึกอบรม: การได้รับรางวัลในการแข่งขันโอลิมปิกด้านสารสนเทศศาสตร์จะช่วยเพิ่มโอกาสให้กับนักเรียนในการหางาน - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSlZzRjVuTmlWRE0wN0lSS25xb2U3SWJoYTlrandxdUlKT1FyX0tUZDJkcmc1YlpxVWZaWkkzQ0VGQUFxU3MtYmV0SGxweE9kcXA3bVFJY1RvdmR3azJndGJpZTg0VE1mSEJSZkVkczRaQXJ6NTdkZzZSdUhnT2NrRHYyM3QydzhkNlo1d2VhLVN3UFNFcXRKUmNtT0U?oc=5",
+      "pub_date": "2026-12-11T18:46:18+00:00",
+      "pub_ts": 1797014778,
+      "source": "Vietnam.vn",
+      "lang": "th",
+      "tag": "gov-edu",
+      "query": "\"กระทรวงศึกษาธิการ\"",
+      "summary": "กระทรวงศึกษาธิการและการฝึกอบรม: การได้รับรางวัลในการแข่งขันโอลิมปิกด้านสารสนเทศศาสตร์จะช่วยเพิ่มโอกาสให้กับนักเรียนในการหางาน&nbsp;&nbsp;Vietnam.vn",
+      "relevance": 165,
+      "audiences": [
+        "administrators",
+        "students"
+      ],
+      "title_th": "กระทรวงศึกษาธิการและการฝึกอบรม: การได้รับรางวัลในการแข่งขันโอลิมปิกด้านสารสนเทศศาสตร์จะช่วยเพิ่มโอกาสให้กับนักเรียนในการหางาน - Vietnam.vn"
+    },
+    {
+      "title": "สำนักงานศึกษาธิการจังหวัดสระแก้ว ได้จัดเวทีแลกเปลี่ยนเรียนรู้และถอดบทเรียนสถานศึกษานำร่องในพื้นที่นวัตกรรมการศึกษา และสถานศึกษาที่เข้าร่วมโครงการขับเคลื่อนโรงเรียนพัฒนาตนเองเชิงพื้นที่ (TSQM-A) จังหวัดสระแก้ว - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBmM09xV0hyMjB4NjFIMUctTEpfdGFjTjNBSFZwVkVQUmd3b2d5ZTRCMGVDUGMyM3lfQnlCZXZkMFdfQVhCZnhJ?oc=5",
+      "pub_date": "2026-12-11T14:51:23+00:00",
+      "pub_ts": 1797000683,
+      "source": "สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "lang": "th",
+      "tag": "gov-edu",
+      "query": "\"กระทรวงศึกษาธิการ\"",
+      "summary": "สำนักงานศึกษาธิการจังหวัดสระแก้ว ได้จัดเวทีแลกเปลี่ยนเรียนรู้และถอดบทเรียนสถานศึกษานำร่องในพื้นที่นวัตกรรมการศึกษา และสถานศึกษาที่เข้าร่วมโครงการขับเคลื่อนโรงเรียนพัฒนาตนเองเชิงพื้นที่ (TSQM-A) จังหวัดสระแก้ว&nbsp;&nbsp;สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "relevance": 165,
+      "audiences": [
+        "administrators",
+        "edu-tech"
+      ],
+      "title_th": "สำนักงานศึกษาธิการจังหวัดสระแก้ว ได้จัดเวทีแลกเปลี่ยนเรียนรู้และถอดบทเรียนสถานศึกษานำร่องในพื้นที่นวัตกรรมการศึกษา และสถานศึกษาที่เข้าร่วมโครงการขับเคลื่อนโรงเรียนพัฒนาตนเองเชิงพื้นที่ (TSQM-A) จังหวัดสระแก้ว - สำนักงานปลัดกระทรวงศึกษาธิการ"
+    },
+    {
+      "title": "สำนักงานศึกษาธิการจังหวัดสระแก้ว จัดกิจกรรมรวมพลังต่อต้านการทุจริต เนื่องในวันต่อต้านคอร์รัปชันสากล ประจำปึงบประมาณ พ.ศ. 2570 - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5XdC1LalZDS2tZdzZlc2tYMi10VEc3aERXVmhVNXgteGdBQkU5bWUyUnp1M3Exa3p0cF9OLTltMnRna0VMeHZyUw?oc=5",
+      "pub_date": "2026-12-11T14:40:43+00:00",
+      "pub_ts": 1797000043,
+      "source": "สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "lang": "th",
+      "tag": "gov-edu",
+      "query": "\"กระทรวงศึกษาธิการ\"",
+      "summary": "สำนักงานศึกษาธิการจังหวัดสระแก้ว จัดกิจกรรมรวมพลังต่อต้านการทุจริต เนื่องในวันต่อต้านคอร์รัปชันสากล ประจำปึงบประมาณ พ.ศ. 2570&nbsp;&nbsp;สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "relevance": 165,
+      "audiences": [
+        "administrators"
+      ],
+      "title_th": "สำนักงานศึกษาธิการจังหวัดสระแก้ว จัดกิจกรรมรวมพลังต่อต้านการทุจริต เนื่องในวันต่อต้านคอร์รัปชันสากล ประจำปึงบประมาณ พ.ศ. 2570 - สำนักงานปลัดกระทรวงศึกษาธิการ"
+    },
+    {
+      "title": "สำนักงานศึกษาธิการจังหวัดสระแก้ว จัดกิจกรรมเนื่องในวันคล้ายวันพระราชสมภพพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร วันชาติ และวันพ่อแห่งชาติ ประจำปีพุทธศักราช 2569 - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4yVEVNVDYyeHpqZnA3UkluVFoyVFdMdEQ0OExFS1p6UU9JRVZtaThiMXFjVGlxUVZod2NGblJRVTRHLURIVHZMUQ?oc=5",
+      "pub_date": "2026-12-11T14:16:02+00:00",
+      "pub_ts": 1796998562,
+      "source": "สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "lang": "th",
+      "tag": "gov-edu",
+      "query": "\"กระทรวงศึกษาธิการ\"",
+      "summary": "สำนักงานศึกษาธิการจังหวัดสระแก้ว จัดกิจกรรมเนื่องในวันคล้ายวันพระราชสมภพพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร วันชาติ และวันพ่อแห่งชาติ ประจำปีพุทธศักราช 2569&nbsp;&nbsp;สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "relevance": 165,
+      "audiences": [
+        "administrators"
+      ],
+      "title_th": "สำนักงานศึกษาธิการจังหวัดสระแก้ว จัดกิจกรรมเนื่องในวันคล้ายวันพระราชสมภพพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร วันชาติ และวันพ่อแห่งชาติ ประจำปีพุทธศักราช 2569 - สำนักงานปลัดกระทรวงศึกษาธิการ"
+    },
+    {
+      "title": "กรมคุ้มครองสิทธิและเสรีภาพ มอบประกาศนียบัตร ให้กับครูและบุคลากรทางการศึกษา ที่ผ่านการอบรมส่งเสริมสิทธิเสรีภาพและสิทธิมนุษยชน ในพื้นที่จังหวัดนราธิวาส ครั้งที่ 2 ประจำปีงบประมาณ พ.ศ. 2570 - thailandplus",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81R0NhOFFqclp2dTAyLXk2WmFWWEdHb0hoQ1l2X3pndW0yMHlNTjR1WF94RzZINEFidTJIU2U3YkNQZDdrUmwzNUZMazdHNU9aWXlLazlwcw?oc=5",
+      "pub_date": "2026-12-11T12:44:32+00:00",
+      "pub_ts": 1796993072,
+      "source": "thailandplus",
+      "lang": "th",
+      "tag": "gov-edu",
+      "query": "\"ครูและบุคลากรทางการศึกษา\"",
+      "summary": "กรมคุ้มครองสิทธิและเสรีภาพ มอบประกาศนียบัตร ให้กับครูและบุคลากรทางการศึกษา ที่ผ่านการอบรมส่งเสริมสิทธิเสรีภาพและสิทธิมนุษยชน ในพื้นที่จังหวัดนราธิวาส ครั้งที่ 2 ประจำปีงบประมาณ พ.ศ. 2570&nbsp;&nbsp;thailandplus",
+      "relevance": 165,
+      "audiences": [
+        "administrators",
+        "edu-tech",
+        "teachers"
+      ],
+      "title_th": "กรมคุ้มครองสิทธิและเสรีภาพ มอบประกาศนียบัตร ให้กับครูและบุคลากรทางการศึกษา ที่ผ่านการอบรมส่งเสริมสิทธิเสรีภาพและสิทธิมนุษยชน ในพื้นที่จังหวัดนราธิวาส ครั้งที่ 2 ประจำปีงบประมาณ พ.ศ. 2570 - thailandplus"
+    },
+    {
+      "title": "กระทรวงศึกษาธิการและการฝึกอบรมจะสร้าง 'ระบบภูมิคุ้มกันดิจิทัล' สำหรับนักเรียน - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUjlLa3ZwSDRJVFhWXzYxX1ZKMmJRQk5sbjBQaHYxYXhiWkdDTGJyMmR1SHNTYnYxaUVCOGxIbnlEeVRQMklmemNUQ0RXNDRsd2ZRRUhvZWRzMlh2QkNCUXk1UldLNENnaFRxV280WXgxZ2k3YURhcEJQQkNoZFc4LVZUcVlQcXlOcW1hanpoa2RCSjlWLVRERHFzSVBWZkVC?oc=5",
+      "pub_date": "2026-12-11T11:00:11+00:00",
+      "pub_ts": 1796986811,
+      "source": "Vietnam.vn",
+      "lang": "th",
+      "tag": "gov-edu",
+      "query": "\"กระทรวงศึกษาธิการ\"",
+      "summary": "กระทรวงศึกษาธิการและการฝึกอบรมจะสร้าง 'ระบบภูมิคุ้มกันดิจิทัล' สำหรับนักเรียน&nbsp;&nbsp;Vietnam.vn",
+      "relevance": 165,
+      "audiences": [
+        "administrators",
+        "edu-tech",
+        "students"
+      ],
+      "title_th": "กระทรวงศึกษาธิการและการฝึกอบรมจะสร้าง 'ระบบภูมิคุ้มกันดิจิทัล' สำหรับนักเรียน - Vietnam.vn"
+    },
+    {
+      "title": "นำ 15 นักเรียนชมคอนเสิร์ต BOYdKO\nเรียนรู้เบื้องหลังการจัดงาน สร้างแรงบันดาลใจ-ค้นหาตัวตน-ลดเวลาหน้าจอ\n.\n10 ธันวาคม 2569 นายประเสริฐ จันทรรวงทอง รัฐมนตรีว่าการกระทรวงศึกษาธิการ นำนักเรียนในสังกัด 15 คนจากทุกภูมิภาคทั่วประเทศ ซึ่งผ่านการคัดเลือกจากกิจกรรม ‘ปิดจอ เปิดเพลง บรรเลงดนตรี’ ชมเบื้องหลังการทำงานของคอนเสิร์ต BOYdKO CHRISTMAS CONCERT ณ อิมแพ็ค อารีน่า เมืองทองธานี โดยมีนายวัลลภ รุจิรากร เลขานุการรัฐมนตรีว่าการกระทรวงศึกษาธิการ และนายตติยภัทร์ ปิติเศรษฐพันธุ์ โฆษกกระทรวงศึกษาธิการ ร่วมพานักเรียนเยี่ยมชมการจัดงาน เพื่อส่งเสริมการเรียนรู้นอกห้องเรียน ลดเวลาการใช้สมาร์ทโฟน เปิดมุมมองสายอาชีพในอุตสาหกรรมสร้างสรรค์ และสร้างแรงบันดาลใจให้เยาวชนต่อยอดความสามารถด้านดนตรี พร้อมเผยว่ากระทรวงศึกษาธิการอยู่ระหว่างเตรียมออกแบบรูปแบบการประกวดแข่งขันดนตรีสำหรับนักเรียน ทั้งประเภทเดี่ยวและวงดนตรี (แบนด์) และจะขยายโอกาสให้ครอบคลุมสถานศึกษาทั่วประเทศ\n.\nกระทรวงศึกษาธิการจัดกิจกรรมดังกล่าวเพื่อส่งเสริมการเรียนรู้นอกห้องเรียน เปิดโอกาสให้นักเรียนชั้นมัธยมศึกษาปีที่ 1–6 และนักศึกษาระดับประกาศนียบัตรวิชา - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMimwdBVV95cUxONDB5eFhZbFNUckt1QjA3VXpYZmZhLVExSVRqR0RxN2pwRzJMRWlaVnNWVy1Wdy1hMWdCUDBaZnFHR1JpRk55LXdwU1dzWlQ2ZFl1R0xYMzVhTnRWY0k5Rm0wYkNUazRXaGJZSXIteW45RTdoMHNucWlHUmkzQ0twWXUzTWlnVklGT1FMZUQzMmdvVl8wUUVOaF9HR09YSXJvejNCUDk2SlhzbUtrVmdNVlNQN3JrQ2lwaHdLWDJ1eUNyZDlOcnF3cS00VUdCX1pJUHY2SmF6bjd0bldiQkJCY0ZGZlVsLUgya3ByR0h5SEVjdUxuWHZLWVpFeGxFQ0JCcFNxR1Y1TjNlZGVDV1NBQ1ZTeGU5ZDVUZjlfZ2poUm9EUFlCVkFCaVF5N09GTldDdU9CSldvOXVvNWRBOE13U0djc2VtM0xXRlE0YzlEeXNsd2pkcEVST2dTTFJHelAwZ3pSVWFGWkIwbzBkd0t4MEZQUjVwRFF0cDN1aGRxYzZRWTNYS3J6RnBpbkJ3M24xTU1Od1NiOFlRV0VGeTkyTWlMOXpIRDdZRjcyZFpGTnAyYW1GaHFNY19hVXBkdkRHQ21kbTFrU0dLQVJubkZZWGF3OS10V1RoZS0yTjZIVVpRTHRWN3pDZENmdGtra1ZSYXVGUVRCc0czRkl6MXpTcnBoSFhDemVLVXY4SkJ4MUNuRVh0eFBPakwzSjQ0SnVnLWV0ZS1SeDI2eW8tUE5hSGUydUM1NmtvUDdoSGtxM2Y5bjVZV0RmTGR5bUpSNG0yYnVoTk1fQjRBWExFdEY5cl9KSmIzc18zQ1Y4NTVGZjFlSTJDZjRIX3R2cEtNdFZ6bnpVSUhyeDRCR3BxUGtWaFNKV0t4M1kxMTVCRkg2R2hoOWpGMnZYLVYxWFhOZEN2TE9YZVZOWE42RWhEQjhJdGlqTmtKZ2JlMW13dlhPMkduMzZvWTFiWE52YzFJOWRmYnlLeWZNV0FUS2x3R2RmMDJYQmE3WGduXzJkMTlnc0ZyUzZXM25DOFBrdVZxd09wY2xpQXhTSWkwaWRiSEVJRVd3OUs3T1BxZzBqem5nTWxNVk54WVlCLWJDdDYxa0FVQlljUWpNQm96OG05dk5KbjdTN3NNT211Tzl2VXJCdzRXc1NOOW41Z1pqUVV5NUJGMFdESGttTnNLZzNLbDNYaENVNXdzbGlpUHNxSUlXOTdtSVpjX01aRVg1NA?oc=5",
+      "pub_date": "2026-12-11T11:00:04+00:00",
+      "pub_ts": 1796986804,
+      "source": "Facebook",
+      "lang": "th",
+      "tag": "gov-edu",
+      "query": "\"กระทรวงศึกษาธิการ\"",
+      "summary": "นำ 15 นักเรียนชมคอนเสิร์ต BOYdKO\nเรียนรู้เบื้องหลังการจัดงาน สร้างแรงบันดาลใจ-ค้นหาตัวตน-ลดเวลาหน้าจอ\n.\n10 ธันวาคม 2569 นายประเสริฐ จันทรรวงทอง รัฐมนตรีว่าการกระทรวงศึกษาธิการ นำนักเรียนในสังกัด 15 คนจากทุกภูมิภาคทั่วประเทศ ซึ่งผ่านการคัดเลือกจากกิจกรรม ‘ปิดจอ เปิดเพลง บรรเลงดนตร",
+      "relevance": 165,
+      "audiences": [
+        "administrators",
+        "students",
+        "teachers"
+      ],
+      "title_th": "นำ 15 นักเรียนชมคอนเสิร์ต BOYdKO\nเรียนรู้เบื้องหลังการจัดงาน สร้างแรงบันดาลใจ-ค้นหาตัวตน-ลดเวลาหน้าจอ\n.\n10 ธันวาคม 2569 นายประเสริฐ จันทรรวงทอง รัฐมนตรีว่าการกระทรวงศึกษาธิการ นำนักเรียนในสังกัด 15 คนจากทุกภูมิภาคทั่วประเทศ ซึ่งผ่านการคัดเลือกจากกิจกรรม ‘ปิดจอ เปิดเพลง บรรเลงดนตรี’ ชมเบื้องหลังการทำงานของคอนเสิร์ต BOYdKO CHRISTMAS CONCERT ณ อิมแพ็ค อารีน่า เมืองทองธานี โดยมีนายวัลลภ รุจิรากร เลขานุการรัฐมนตรีว่าการกระทรวงศึกษาธิการ และนายตติยภัทร์ ปิติเศรษฐพันธุ์ โฆษกกระทรวงศึกษาธิการ ร่วมพานักเรียนเยี่ยมชมการจัดงาน เพื่อส่งเสริมการเรียนรู้นอกห้องเรียน ลดเวลาการใช้สมาร์ทโฟน เปิดมุมมองสายอาชีพในอุตสาหกรรมสร้างสรรค์ และสร้างแรงบันดาลใจให้เยาวชนต่อยอดความสามารถด้านดนตรี พร้อมเผยว่ากระทรวงศึกษาธิการอยู่ระหว่างเตรียมออกแบบรูปแบบการประกวดแข่งขันดนตรีสำหรับนักเรียน ทั้งประเภทเดี่ยวและวงดนตรี (แบนด์) และจะขยายโอกาสให้ครอบคลุมสถานศึกษาทั่วประเทศ\n.\nกระทรวงศึกษาธิการจัดกิจกรรมดังกล่าวเพื่อส่งเสริมการเรียนรู้นอกห้องเรียน เปิดโอกาสให้นักเรียนชั้นมัธยมศึกษาปีที่ 1–6 และนักศึกษาระดับประกาศนียบัตรวิชา - Facebook"
+    },
+    {
+      "title": "ศธจ.เพชรบุรี จัดประชุมคณะอนุกรรมการบริหารราชการเชิงยุทธศาสตร์ ติดตามผลปี 2569 และพิจารณาแผนการศึกษาปี 2570 - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQX0ZVYTgtVmpfa2pPM0hBUy0xLUZVVEVmTXVWcU1ObWE5VC1BVEhzYzJGUU14YTlCVjVickxQWks3Nm9nNnktVFJPSDdmQS1xXzl1RzNQSFBBTXhDcnV0dmpyVjZ6bElnUk1Sc1RoaWRucVB4SW5qUEdaYXRCbUI3bWQ1OTljRHlhVnpwVmNsV0ZmRGdQcEo0STdkb3BldmtyNG1CY01jdG93WUZ1U2p5bUEwNGw5YkFnRFlQQ3pUNDZwazVlTG9QdUw4cFMyYjM3TndJU1pnT1dMeE4wTW9JTHNuUnVQZm0zYUkydmpVRlRCZGN0LV9hQVAtTHBZdEZpSDJuSnMxcnBwRG1WMUVuZExJRUp6MThwRHpNZjE0NUZMczJJNHdyelR6ZUtuZGdkZ013RWIwMlZ3cFIwT2c?oc=5",
+      "pub_date": "2026-12-11T09:43:04+00:00",
+      "pub_ts": 1796982184,
+      "source": "สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "lang": "th",
+      "tag": "gov-edu",
+      "query": "\"กระทรวงศึกษาธิการ\"",
+      "summary": "ศธจ.เพชรบุรี จัดประชุมคณะอนุกรรมการบริหารราชการเชิงยุทธศาสตร์ ติดตามผลปี 2569 และพิจารณาแผนการศึกษาปี 2570&nbsp;&nbsp;สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "relevance": 165,
+      "audiences": [
+        "administrators"
+      ],
+      "title_th": "ศธจ.เพชรบุรี จัดประชุมคณะอนุกรรมการบริหารราชการเชิงยุทธศาสตร์ ติดตามผลปี 2569 และพิจารณาแผนการศึกษาปี 2570 - สำนักงานปลัดกระทรวงศึกษาธิการ"
+    },
+    {
+      "title": "ศธจ.เพชรบุรี เป็นประธานพิธีรับผ้าพันคอจิตอาสาพระราชทาน โรงเรียนบ้านลาดวิทยา - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPbi1GTGVkN1dPb0x0aWoya1RQVWwxb2RIZWlISVlWWWZNdnRnTEwyUWJIc1B6Q2tHQ2QyNkVRc1I1c2N3S0tfd0VucDgteFlMVnRWMWhsYnJ2YXdxRjJLVmwzY3R2a0lPcUcta3hucnVDdnNaRFNFZGxBOGoxZkpNa0NzVFVVZ2w3dGxFLXlIbkRqNWktdzMzNnUxOGFJTmlaa3hCT3NaUzVoQVhGU1VsYkh6MTdPTXFtTDNDNFBhZVBkRnV5eDdjcnc1ZHVnY1YyNEwwX1dMNlNVU3FVRVZsa1JsYnQwOHJraGU4UHg4WVljVVJkYjNoY1B3TW50dGZnT1ZCWjZ6R2lRUGlWV09SUVRxRmp1TDBtcW9mVjU3dWptUWhTbnZKM195MjNDdjRzeUhlbEVHc1dvQTdSd1VyVUhjcnBZUQ?oc=5",
+      "pub_date": "2026-12-11T09:37:53+00:00",
+      "pub_ts": 1796981873,
+      "source": "สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "lang": "th",
+      "tag": "gov-edu",
+      "query": "\"กระทรวงศึกษาธิการ\"",
+      "summary": "ศธจ.เพชรบุรี เป็นประธานพิธีรับผ้าพันคอจิตอาสาพระราชทาน โรงเรียนบ้านลาดวิทยา&nbsp;&nbsp;สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "relevance": 165,
+      "audiences": [
+        "administrators"
+      ],
+      "title_th": "ศธจ.เพชรบุรี เป็นประธานพิธีรับผ้าพันคอจิตอาสาพระราชทาน โรงเรียนบ้านลาดวิทยา - สำนักงานปลัดกระทรวงศึกษาธิการ"
+    },
+    {
+      "title": "(ศธจ.ชัยนาท) จัดอบรมเชิงปฏิบัติการ“การพัฒนาศักยภาพบุคลากรด้านทักษะการใช้ E-Office” - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNcWs5T2x2Mi12NGczQzhjYkozaGdicDZwR0RxSWtfdDBCeHZvUm5jbzRISzFPUTRkTWVraGFpTFpZMTRHSkFYM291Nk1vcXRzLW1LQ1lzaklkMkFvZkZwV1p5MEE2dkNTRjRyaThGc2RIYzNLT1h0SkxCc05oR0Z1ejAtMUEwTEhJRGV4aGU2MjI5ZVNtM2l6NlNRSS1CcGFuSEJWV3hGLXZmb0hwRkx5VW9pVVlrQWVaZE8yR0pJQTBzN3RrR19lSmdodjNwSkJFaVVpSlFoUHlWZm5sUXMybVZfNXVvOHlRaUNKdjlSVlVhakhiTnJaQ2hZQUVsZ2EtQUN0WHZONlJUc3VoVzJGbUllMnYyNnIzTHZKZnpKc0JOaEpLSUVRTVczdFd1YWVGaW56Q3lNZjczZw?oc=5",
+      "pub_date": "2026-12-11T09:25:35+00:00",
+      "pub_ts": 1796981135,
+      "source": "สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "lang": "th",
+      "tag": "gov-edu",
+      "query": "\"กระทรวงศึกษาธิการ\"",
+      "summary": "(ศธจ.ชัยนาท) จัดอบรมเชิงปฏิบัติการ“การพัฒนาศักยภาพบุคลากรด้านทักษะการใช้ E-Office”&nbsp;&nbsp;สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "relevance": 165,
+      "audiences": [
+        "administrators"
+      ],
+      "title_th": "(ศธจ.ชัยนาท) จัดอบรมเชิงปฏิบัติการ“การพัฒนาศักยภาพบุคลากรด้านทักษะการใช้ E-Office” - สำนักงานปลัดกระทรวงศึกษาธิการ"
+    },
+    {
+      "title": "สพฐ. สั่งสถานศึกษาเฝ้าระวังเข้ม ฝุ่น PM2.5 เกินค่ามาตรฐานในหลายพื้นที่ - The Bangkok Insight",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5idjJZSHVDV2JYYVFIalBhdkZUaE91VFZCb3B3S2NsYmw2alhSSWhZSlJ5ckhvSmhlSVdQQkNQYUZMYjhUMkhqUHJ3SC15YjhKZGFpUWhGS3JxYVpzWjNuSTZZN1psblY1RkItMUVvQ3Fod1cyOEFybEJpRVg?oc=5",
+      "pub_date": "2026-12-11T08:43:22+00:00",
+      "pub_ts": 1796978602,
+      "source": "The Bangkok Insight",
+      "lang": "th",
+      "tag": "gov-edu",
+      "query": "\"ครูและบุคลากรทางการศึกษา\"",
+      "summary": "สพฐ. สั่งสถานศึกษาเฝ้าระวังเข้ม ฝุ่น PM2.5 เกินค่ามาตรฐานในหลายพื้นที่&nbsp;&nbsp;The Bangkok Insight",
+      "relevance": 165,
+      "audiences": [
+        "administrators"
+      ],
+      "title_th": "สพฐ. สั่งสถานศึกษาเฝ้าระวังเข้ม ฝุ่น PM2.5 เกินค่ามาตรฐานในหลายพื้นที่ - The Bangkok Insight"
+    },
+    {
+      "title": "อย่าเอาปอดเด็กไปแลกกับการเข้าแถว! สพฐ. คุมเข้ม PM2.5 ปรับเรียน-ปิดรร.ได้ - เดลินิวส์",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaZ0duV0UwcTBtbUc1RjJQem5nOEQzSFh6UzhaUWpTVWg5eGRGS3BFZHFOLXdfbi1PbVh6MlVhY3lYZEEwSm5pZGhERjdhY0JXemVF?oc=5",
+      "pub_date": "2026-12-11T07:24:00+00:00",
+      "pub_ts": 1796973840,
+      "source": "เดลินิวส์",
+      "lang": "th",
+      "tag": "gov-edu",
+      "query": "site:dailynews.co.th การศึกษา",
+      "summary": "อย่าเอาปอดเด็กไปแลกกับการเข้าแถว! สพฐ. คุมเข้ม PM2.5 ปรับเรียน-ปิดรร.ได้&nbsp;&nbsp;เดลินิวส์",
+      "relevance": 165,
+      "audiences": [
+        "administrators"
+      ],
+      "title_th": "อย่าเอาปอดเด็กไปแลกกับการเข้าแถว! สพฐ. คุมเข้ม PM2.5 ปรับเรียน-ปิดรร.ได้ - เดลินิวส์"
+    },
+    {
+      "title": "ทำใจไม่ได้! รทสช. แจงงดโหวตรมต.ภูมิใจไทย ชี้แก้พลังงานไม่ได้ ขอเป็นฝ่ายค้าน - ข่าวสด",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JTWt0ZElZbHpPYVIySUtyVlhjUnZFVnhuVkx0X2puNkxoLUZnVWpzeXpJQmZwQkhsREFtdFlJdzd2cnQ0UjI4Q3g1cjNHWGdZQnFLZ21uYVRCY2la?oc=5",
+      "pub_date": "2026-12-11T05:16:00+00:00",
+      "pub_ts": 1796966160,
+      "source": "ข่าวสด",
+      "lang": "th",
+      "tag": "gov-edu",
+      "query": "site:khaosod.co.th การศึกษา",
+      "summary": "ทำใจไม่ได้! รทสช. แจงงดโหวตรมต.ภูมิใจไทย ชี้แก้พลังงานไม่ได้ ขอเป็นฝ่ายค้าน&nbsp;&nbsp;ข่าวสด",
+      "relevance": 165,
+      "audiences": [
+        "administrators"
+      ],
+      "title_th": "ทำใจไม่ได้! รทสช. แจงงดโหวตรมต.ภูมิใจไทย ชี้แก้พลังงานไม่ได้ ขอเป็นฝ่ายค้าน - ข่าวสด"
+    },
+    {
+      "title": "โรงเรียนต้องเป็นเซฟโซน! สพฐ. เดินหน้า SPS สร้างพื้นที่ปลอดภัยให้เด็ก - เดลินิวส์",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94d2JtdVEyS0xCUUNUMUdWZzNjSm1ydG5GU2dhaVBpN2phLXlfUXZhRmE5bndLX1dQc0FTMk5BM2dvbjRmQV9PUnRSanZSTlFWODhr?oc=5",
+      "pub_date": "2026-12-11T02:24:00+00:00",
+      "pub_ts": 1796955840,
+      "source": "เดลินิวส์",
+      "lang": "th",
+      "tag": "gov-edu",
+      "query": "site:dailynews.co.th การศึกษา",
+      "summary": "โรงเรียนต้องเป็นเซฟโซน! สพฐ. เดินหน้า SPS สร้างพื้นที่ปลอดภัยให้เด็ก&nbsp;&nbsp;เดลินิวส์",
+      "relevance": 165,
+      "audiences": [
+        "administrators"
+      ],
+      "title_th": "โรงเรียนต้องเป็นเซฟโซน! สพฐ. เดินหน้า SPS สร้างพื้นที่ปลอดภัยให้เด็ก - เดลินิวส์"
+    },
+    {
       "title": "ศธจ.เพชรบุรี เป็นประธานเปิดการแข่งขันทักษะวิชาการและประกวดสิ่งประดิษฐ์นักเรียนโรงเรียนเอกชน ครั้งที่ 11 - สำนักงานปลัดกระทรวงศึกษาธิการ",
       "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPQjRvbGxaWnVKRmNjNXozN3dsUXhkVHNxcUNEUVMyVktBbzBMWk5FVHgzdHl0ZXdkenR3cnd0dENGYWhYUS04aTZ1MWJnZ0ZFMlNHaWQ3VUZQUEFxUm8wSDhGY3NNeHQ2bWtCYlM2dEd4ckRlTzVHTS1vaVh5MXJPTGlDOF9mNFR2S2M1WlB0YzZtQ2xQeFZDWUx5V2NGRlB3TEhUU0RKdmZ0ZkdnTmFhRFUtVjZwbTc0Zm15SlhBYXVtNkdtMzhYeHhreldZTF96NE1KZVZZejRNRW9wdXd2a3BFb2hVNG81NG5SWTVpdXpBcEstZ2VvTXJNd1kwanJGM2F0QXZGQWNuckp6cWt4SG5SeWJERUFMUEQtV05JQ1VJdnN5UmowRjRUV1Y3Z09qNWFBYUdDa2hiTmNYODR5UmZmT0ZXZw?oc=5",
       "pub_date": "2026-12-10T14:07:22+00:00",
@@ -606,252 +856,6 @@
         "administrators"
       ],
       "title_th": "สิริพงศ์ โต้ปมล็อบบี้ สมัยอยู่ ศธ. พ้อถูกบิดเบือนเจตนาดี เย้ยฝ่ายค้าน มโนธิปไตย - ข่าวสด"
-    },
-    {
-      "title": "[วิดีโอ] กระทรวงศึกษาธิการและการฝึกอบรมกำหนดให้ลงทะเบียนเพื่อซื้อตำราเรียนสำหรับปีการศึกษา 2027-2028 ก่อนวันที่ 20 ธันวาคม - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOblBxa0dKNjk4THMyV0pfelZ4eUxkRnpkY0FnV3RGckFUZXM5LTFLTUNqR2FadmFqM0xqdFRNSkN0d1FsVlhTZ0VDeGIzRUNETGpSbFhhTE9RZVp6VkRzbmJhSGxsSXJ1ZXpJNlY3T09QaWV2UTduMjJveXpEeVQxckdnaU13bDMyZ2U3bTFRcVR1U2FEVHRuTG9hcEVIMTBwbDJUU0ZJLXozaWZxcXhTSURNVzItSTc0eEZoejM2MW9Ldw?oc=5",
-      "pub_date": "2026-12-10T08:28:09+00:00",
-      "pub_ts": 1796891289,
-      "source": "Vietnam.vn",
-      "lang": "th",
-      "tag": "gov-edu",
-      "query": "\"กระทรวงศึกษาธิการ\"",
-      "summary": "[วิดีโอ] กระทรวงศึกษาธิการและการฝึกอบรมกำหนดให้ลงทะเบียนเพื่อซื้อตำราเรียนสำหรับปีการศึกษา 2027-2028 ก่อนวันที่ 20 ธันวาคม&nbsp;&nbsp;Vietnam.vn",
-      "relevance": 165,
-      "audiences": [
-        "administrators"
-      ],
-      "title_th": "[วิดีโอ] กระทรวงศึกษาธิการและการฝึกอบรมกำหนดให้ลงทะเบียนเพื่อซื้อตำราเรียนสำหรับปีการศึกษา 2027-2028 ก่อนวันที่ 20 ธันวาคม - Vietnam.vn"
-    },
-    {
-      "title": "กระทรวงศึกษาธิการและการฝึกอบรมตั้งเป้าหมายที่จะจัดหาตำราเรียนให้เพียงพอสำหรับปีการศึกษา 2027-2028 - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSGQ0Vmt1eWsxMEZBbnA2ZENaUEkwWF81RlpvS3o1LVZjU0c0QTdMR2p0YUhMVDQwakZQbUpRSlM5eWV6S29fQk90T19RczAtVDJPaVRuSHVsMHpmR2E0SWI2YU5weWtOb1pMM3hySkdWQ0wwZTM1U244Y0JNMFlybmxxUEQ2SHR1bjJUMm16MkRzM1ZHSGtXalVkTHZiWlpBVjdHSHQ2Yw?oc=5",
-      "pub_date": "2026-12-10T07:29:44+00:00",
-      "pub_ts": 1796887784,
-      "source": "Vietnam.vn",
-      "lang": "th",
-      "tag": "gov-edu",
-      "query": "\"กระทรวงศึกษาธิการ\"",
-      "summary": "กระทรวงศึกษาธิการและการฝึกอบรมตั้งเป้าหมายที่จะจัดหาตำราเรียนให้เพียงพอสำหรับปีการศึกษา 2027-2028&nbsp;&nbsp;Vietnam.vn",
-      "relevance": 165,
-      "audiences": [
-        "administrators"
-      ],
-      "title_th": "กระทรวงศึกษาธิการและการฝึกอบรมตั้งเป้าหมายที่จะจัดหาตำราเรียนให้เพียงพอสำหรับปีการศึกษา 2027-2028 - Vietnam.vn"
-    },
-    {
-      "title": "กระทรวงศึกษาธิการและการฝึกอบรมกำหนดให้นักเรียนทุกคนต้องลงทะเบียนขอรับหนังสือเรียน โดยต้องดำเนินการให้เสร็จสิ้นก่อนวันที่ 20 ธันวาคม - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcnFKdHNGSkJvcjFfTTBSRlNSeGNUdm1kOFpjMGlKZlhZbnFHR3Nad3ZYTUhKbnR4Nkh4MGdpU2NwWVB6LTFYTEJMTENwbkM4NWNvS1dMM0NDX3RpN1JIUUkwVUFYbllMX09HUFJIZUM1aGREM1VVLU92VERMbmgtdjluUkh2d2RNZFktYmVxTUlleXRveFVKZXhSZ0JmUHVGbGs1dkdpbHg3QQ?oc=5",
-      "pub_date": "2026-12-10T06:40:54+00:00",
-      "pub_ts": 1796884854,
-      "source": "Vietnam.vn",
-      "lang": "th",
-      "tag": "gov-edu",
-      "query": "\"กระทรวงศึกษาธิการ\"",
-      "summary": "กระทรวงศึกษาธิการและการฝึกอบรมกำหนดให้นักเรียนทุกคนต้องลงทะเบียนขอรับหนังสือเรียน โดยต้องดำเนินการให้เสร็จสิ้นก่อนวันที่ 20 ธันวาคม&nbsp;&nbsp;Vietnam.vn",
-      "relevance": 165,
-      "audiences": [
-        "administrators",
-        "students"
-      ],
-      "title_th": "กระทรวงศึกษาธิการและการฝึกอบรมกำหนดให้นักเรียนทุกคนต้องลงทะเบียนขอรับหนังสือเรียน โดยต้องดำเนินการให้เสร็จสิ้นก่อนวันที่ 20 ธันวาคม - Vietnam.vn"
-    },
-    {
-      "title": "กระทรวงศึกษาธิการและการฝึกอบรมกำหนดให้นักเรียนลงทะเบียนเพื่อซื้อตำราเรียนสำหรับปีการศึกษาถัดไปก่อนวันที่ 20 ธันวาคม - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZFp2YmN4blVvRmpKZUVHcm14V2hfblhMWV85bjZBLTU1SmxOOVdHUGRqSUh3UlYteTVBNHI1eGhsbHU0MHhuYTN3S0hOb0RfNmpvRlcxekpHRUpPM204bm1HMS1KbkFQUVRObXM0Q1RQMF9JQW5GMGhWeW80T1VabWNxM0pLX3VoNkZBU0RNeV9HalZweTczWlVJYTFKazQ?oc=5",
-      "pub_date": "2026-12-10T03:54:53+00:00",
-      "pub_ts": 1796874893,
-      "source": "Vietnam.vn",
-      "lang": "th",
-      "tag": "gov-edu",
-      "query": "\"กระทรวงศึกษาธิการ\"",
-      "summary": "กระทรวงศึกษาธิการและการฝึกอบรมกำหนดให้นักเรียนลงทะเบียนเพื่อซื้อตำราเรียนสำหรับปีการศึกษาถัดไปก่อนวันที่ 20 ธันวาคม&nbsp;&nbsp;Vietnam.vn",
-      "relevance": 165,
-      "audiences": [
-        "administrators",
-        "students"
-      ],
-      "title_th": "กระทรวงศึกษาธิการและการฝึกอบรมกำหนดให้นักเรียนลงทะเบียนเพื่อซื้อตำราเรียนสำหรับปีการศึกษาถัดไปก่อนวันที่ 20 ธันวาคม - Vietnam.vn"
-    },
-    {
-      "title": "(ศธจ.สระแก้ว) เข้าร่วมงานวันต่อต้านการทุจริต กระทรวงศึกษาธิการ ประจำปีงบประมาณ พ.ศ. 2570 - สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5DN0RDYlgwSXplS0hscWdEVXMxQlNWN2htRjlIeW9tWkdKc194ZWk4MEJGOC1wYXBvR0Q1TzJYbTdzTHd4Q0RR?oc=5",
-      "pub_date": "2026-12-10T03:01:47+00:00",
-      "pub_ts": 1796871707,
-      "source": "สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "lang": "th",
-      "tag": "gov-edu",
-      "query": "\"กระทรวงศึกษาธิการ\"",
-      "summary": "(ศธจ.สระแก้ว) เข้าร่วมงานวันต่อต้านการทุจริต กระทรวงศึกษาธิการ ประจำปีงบประมาณ พ.ศ. 2570&nbsp;&nbsp;สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "relevance": 165,
-      "audiences": [
-        "administrators"
-      ],
-      "title_th": "(ศธจ.สระแก้ว) เข้าร่วมงานวันต่อต้านการทุจริต กระทรวงศึกษาธิการ ประจำปีงบประมาณ พ.ศ. 2570 - สำนักงานปลัดกระทรวงศึกษาธิการ"
-    },
-    {
-      "title": "กระทรวงศึกษาธิการและการฝึกอบรมกำหนดให้ลงทะเบียนขอรับหนังสือเรียนสำหรับปีการศึกษาถัดไปก่อนวันที่ 20 ธันวาคม - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGVSaFZXa0g0MFdUZkpJd2NwdUplQ2FxTXBJb2YwLTdxWTAtT1lHZWtGeU9ZcG53bkF1dEpickd4UnpHcGFTVEszLWRRUDhzUEt3V3dqYWphZDFTdnJNZ1Y3SFZsdVpJdlVnWVFoNm5MaUN3YkZORVJrcWZlR2N5bHlUcW9SWl8zNW5BQk5MaFIzaWc?oc=5",
-      "pub_date": "2026-12-09T18:11:14+00:00",
-      "pub_ts": 1796839874,
-      "source": "Vietnam.vn",
-      "lang": "th",
-      "tag": "gov-edu",
-      "query": "\"กระทรวงศึกษาธิการ\"",
-      "summary": "กระทรวงศึกษาธิการและการฝึกอบรมกำหนดให้ลงทะเบียนขอรับหนังสือเรียนสำหรับปีการศึกษาถัดไปก่อนวันที่ 20 ธันวาคม&nbsp;&nbsp;Vietnam.vn",
-      "relevance": 165,
-      "audiences": [
-        "administrators"
-      ],
-      "title_th": "กระทรวงศึกษาธิการและการฝึกอบรมกำหนดให้ลงทะเบียนขอรับหนังสือเรียนสำหรับปีการศึกษาถัดไปก่อนวันที่ 20 ธันวาคม - Vietnam.vn"
-    },
-    {
-      "title": "ศธภ.6 ร่วมแสดงพลังต่อต้านการทุจริต กระทรวงศึกษาธิการ ประจำปีงบประมาณ พ.ศ. 2570 - สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPZDRqOWJMQjJfdVB0bERrYTBHY0lINWpMd0ROQm9LVGRkWjZTS0FjRlNaUWF2Szl6N19uenJsbHc3NUxxZ0xLOHVTdEVCS0taWk1mMy1WUVd5ZlBwSndwVFhraWxjSktuZ0UwcWpDUFhtNmVrcGRpbGc4WjhTVk1PQ1JiakM1dDdSb3pGU2pSS3RGMklBeFV4YXVObW9sak9aVEtGeVRSbUx6dDFzRHpkUDRCVURZZFBHdkN5NkNWclZrLXQ2SjloZDZPQmNuQnh1T25KS1V1SjNLZUNucV9pRlhBa1BtSWpjbzdvenVvdjI1SXdXcGRna0lTd25BN21RLXcyVkhqdXdvdjhWdmdhWnZjQ0N2Yl9mUk5WcWF6UG1qLUJfR2h1X3p2bmJPX3IzdFRmMHJ0TVJrQzA?oc=5",
-      "pub_date": "2026-12-09T10:53:52+00:00",
-      "pub_ts": 1796813632,
-      "source": "สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "lang": "th",
-      "tag": "gov-edu",
-      "query": "\"กระทรวงศึกษาธิการ\"",
-      "summary": "ศธภ.6 ร่วมแสดงพลังต่อต้านการทุจริต กระทรวงศึกษาธิการ ประจำปีงบประมาณ พ.ศ. 2570&nbsp;&nbsp;สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "relevance": 165,
-      "audiences": [
-        "administrators"
-      ],
-      "title_th": "ศธภ.6 ร่วมแสดงพลังต่อต้านการทุจริต กระทรวงศึกษาธิการ ประจำปีงบประมาณ พ.ศ. 2570 - สำนักงานปลัดกระทรวงศึกษาธิการ"
-    },
-    {
-      "title": "กรมคุ้มครองสิทธิและเสรีภาพ จัดอบรมส่งเสริมสิทธิเสรีภาพและสิทธิมนุษยชน ในพื้นที่จังหวัดชายแดนภาคใต้ สำหรับครูและบุคลากรทางการศึกษา ในพื้นที่จังหวัดนราธิวาส ครั้งที่ 2 - thailandplus",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TT0RoZ21neFRrN2lsRXk1ZkFsdnRUMWZ2QVk0S0pVWjItN2ZDcVEzTHBpVlBSeHJlVEtjcjhuaE91SE5XcFN5c1F1MWdlcVpKanhhRldFOA?oc=5",
-      "pub_date": "2026-12-09T10:24:52+00:00",
-      "pub_ts": 1796811892,
-      "source": "thailandplus",
-      "lang": "th",
-      "tag": "gov-edu",
-      "query": "\"ครูและบุคลากรทางการศึกษา\"",
-      "summary": "กรมคุ้มครองสิทธิและเสรีภาพ จัดอบรมส่งเสริมสิทธิเสรีภาพและสิทธิมนุษยชน ในพื้นที่จังหวัดชายแดนภาคใต้ สำหรับครูและบุคลากรทางการศึกษา ในพื้นที่จังหวัดนราธิวาส ครั้งที่ 2&nbsp;&nbsp;thailandplus",
-      "relevance": 165,
-      "audiences": [
-        "edu-tech",
-        "teachers"
-      ],
-      "title_th": "กรมคุ้มครองสิทธิและเสรีภาพ จัดอบรมส่งเสริมสิทธิเสรีภาพและสิทธิมนุษยชน ในพื้นที่จังหวัดชายแดนภาคใต้ สำหรับครูและบุคลากรทางการศึกษา ในพื้นที่จังหวัดนราธิวาส ครั้งที่ 2 - thailandplus"
-    },
-    {
-      "title": "(ศธจ.เพชรบูรณ์) ร่วม“ประกาศเจตนารมณ์ “กระทรวงศึกษาธิการไม่ทนต่อการทุจริต” MOE Zero Tolerance มุ่งส่งเสริมความโปร่งใส ยึดหลักธรรมาภิบาล” - สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOR0ZfcUFuTVRuTTVmZ1hKZk1qVmlkeXktTXRhVXBHejhON3I1bmR0RTJFTTVBVXpWbGhTeGJNSHJ3V21oc1lEVzRIWDJDZ2hTbGlxXzlSV0xkRUNZanpjSDZOeFpHa0J1U2FiRTJzaEtrem5HWm50RHFyczdta281U21wQzhyV1RPeHpuQjg3eThIakJRaE9VM2JyNW9ITU5oTWl3SF9zMEp4QkE4dnVQS2xQV2ZmdFczYzFNa0dGMmFVb3Zmc2taV0VhRllqZDdVN3IweVVFSkNiZkYwTVRqSHBScE5kN2RyczNUcXFMNWx1UnRSVU1udEJnTHpTbDRFU2hROXhBUE40d0FHUm5rVWlhWS0zRXRJUFUwSG41LU9rY3RBY2h4bUc4MFBqOVdB?oc=5",
-      "pub_date": "2026-12-09T07:18:31+00:00",
-      "pub_ts": 1796800711,
-      "source": "สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "lang": "th",
-      "tag": "gov-edu",
-      "query": "\"ศธ.\" ประกาศ",
-      "summary": "(ศธจ.เพชรบูรณ์) ร่วม“ประกาศเจตนารมณ์ “กระทรวงศึกษาธิการไม่ทนต่อการทุจริต” MOE Zero Tolerance มุ่งส่งเสริมความโปร่งใส ยึดหลักธรรมาภิบาล”&nbsp;&nbsp;สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "relevance": 165,
-      "audiences": [
-        "administrators"
-      ],
-      "title_th": "(ศธจ.เพชรบูรณ์) ร่วม“ประกาศเจตนารมณ์ “กระทรวงศึกษาธิการไม่ทนต่อการทุจริต” MOE Zero Tolerance มุ่งส่งเสริมความโปร่งใส ยึดหลักธรรมาภิบาล” - สำนักงานปลัดกระทรวงศึกษาธิการ"
-    },
-    {
-      "title": "(ศธจ.เพชรบูรณ์) ร่วม“ประกาศเจตนารมณ์ต่อต้านการทุจริต เนื่องในวันต่อต้านคอร์รัปชันสากล (ประเทศไทย) ภายใต้แนวคิด “เชื่อมเส้นโกง เปิดโปงคอร์รัปชัน” จังหวัดเพชรบูรณ์” - สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPM2RmV3dpMC1Nck9XWXdVVWQ3YlFEaTZsWm5jRm5raXR6X0NHM3NuM1BSNmZEa1FxUXVQQjVpbjBXbzh2eWx6SXdMNzNEZGdzalNTUnF6dTlUMERWUkVUNUNkM3pCUXI4cWRnM0VfemJTd0JzV09lNTVSMHFiLTV2TmZSVnNqRWJkMHpXSmV0TVd5cXN0aFM2NjdRR3dqRHp3NnpESTUzZVhSeS13YXBzdWNDcVA3b1laZDlwQVNUSGRGaFd0WVBFdnI4eEJkZzQ0TFBTamltWHBReDMwVDBMZFktcnl4MVRtWTZ5cWZXd09MTmlkVXJNVXhlcFliLWJuWVZHZUwwZ0F1VE43X1RaSnNyZ1AtWk03S1VqSlVXa0JSNE10M3hldDBDV2IwcXlE?oc=5",
-      "pub_date": "2026-12-09T04:38:15+00:00",
-      "pub_ts": 1796791095,
-      "source": "สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "lang": "th",
-      "tag": "gov-edu",
-      "query": "\"ศธ.\" ประกาศ",
-      "summary": "(ศธจ.เพชรบูรณ์) ร่วม“ประกาศเจตนารมณ์ต่อต้านการทุจริต เนื่องในวันต่อต้านคอร์รัปชันสากล (ประเทศไทย) ภายใต้แนวคิด “เชื่อมเส้นโกง เปิดโปงคอร์รัปชัน” จังหวัดเพชรบูรณ์”&nbsp;&nbsp;สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "relevance": 165,
-      "audiences": [
-        "administrators"
-      ],
-      "title_th": "(ศธจ.เพชรบูรณ์) ร่วม“ประกาศเจตนารมณ์ต่อต้านการทุจริต เนื่องในวันต่อต้านคอร์รัปชันสากล (ประเทศไทย) ภายใต้แนวคิด “เชื่อมเส้นโกง เปิดโปงคอร์รัปชัน” จังหวัดเพชรบูรณ์” - สำนักงานปลัดกระทรวงศึกษาธิการ"
-    },
-    {
-      "title": "‘ประเสริฐ’ ชูระบบดิจิทัลสกัดทุจริต ศธ. ลดใช้ดุลพินิจคน ปลูกฝังเด็ก-ครูยึดธรรมาภิบาล - เดลินิวส์",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MMHFmZERBUmN0dXg2NnV2S2NXNDI5bjNUM1N4aEg4RDFzbFBrT3hDRGdtVURVS0xWYy0xWlk3UEsyMkJrSEFhcHBndkpMMTVOajRv?oc=5",
-      "pub_date": "2026-12-09T04:21:00+00:00",
-      "pub_ts": 1796790060,
-      "source": "เดลินิวส์",
-      "lang": "th",
-      "tag": "gov-edu",
-      "query": "site:dailynews.co.th การศึกษา",
-      "summary": "‘ประเสริฐ’ ชูระบบดิจิทัลสกัดทุจริต ศธ. ลดใช้ดุลพินิจคน ปลูกฝังเด็ก-ครูยึดธรรมาภิบาล&nbsp;&nbsp;เดลินิวส์",
-      "relevance": 165,
-      "audiences": [
-        "administrators",
-        "edu-tech"
-      ],
-      "title_th": "‘ประเสริฐ’ ชูระบบดิจิทัลสกัดทุจริต ศธ. ลดใช้ดุลพินิจคน ปลูกฝังเด็ก-ครูยึดธรรมาภิบาล - เดลินิวส์"
-    },
-    {
-      "title": "โรงเรียนเอกชนดังพิจิตร ประกาศเลิกกิจการ ปีการศึกษา2570 ชี้เด็กเกิดน้อยเข้าสู่สังคมสูงวัย- ขาดทุนต่อเนื่อง - มติชนออนไลน์",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrSzZxbkNmMU84TU1wNmlXOUhWSzNPUExOWVJTN0NBYndJZGFKX3YzRFlqdl9XUENoZnBib3Z6VEtaZjRCRzFyV0hjSV9FRVVXd2YxNDlMYktkVjBOamg5M3hXdmNIUQ?oc=5",
-      "pub_date": "2026-12-09T01:52:10+00:00",
-      "pub_ts": 1796781130,
-      "source": "มติชนออนไลน์",
-      "lang": "th",
-      "tag": "gov-edu",
-      "query": "site:matichon.co.th การศึกษา",
-      "summary": "โรงเรียนเอกชนดังพิจิตร ประกาศเลิกกิจการ ปีการศึกษา2570 ชี้เด็กเกิดน้อยเข้าสู่สังคมสูงวัย- ขาดทุนต่อเนื่อง&nbsp;&nbsp;มติชนออนไลน์",
-      "relevance": 165,
-      "audiences": [
-        "administrators",
-        "private-edu"
-      ],
-      "title_th": "โรงเรียนเอกชนดังพิจิตร ประกาศเลิกกิจการ ปีการศึกษา2570 ชี้เด็กเกิดน้อยเข้าสู่สังคมสูงวัย- ขาดทุนต่อเนื่อง - มติชนออนไลน์"
-    },
-    {
-      "title": "ศธ. เชิดชูเกียรติ “ครูดีไม่มีอบายมุข” ปีที่ 15 มอบโล่ประกาศเกียรติคุณ 346 คน ยกย่องครูต้นแบบผู้ยึดมั่นคุณธรรม สร้างสถานศึกษาปลอดอบายมุข - สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmRaUkpKRVUzRGVqSUNndy04UHB4VE1ZX0l3dExUcWEwWU1zUzVKZlRtUmFIUWlaR1A4MlU5QTlMMVlqU2l5Y1hUMnljLU56cHpOV3EyeG04cU1fLXNJT1Z6ZnBJODVrdktscVFuTDRtekU1aFZvaFhpYnVnYm5Wbm1YX25vUmdLSlNjMmhwaU1tX25vd0hLSjlidmoybWFRemtsckxVaFhqRTRYWXkwWEVTaw?oc=5",
-      "pub_date": "2026-12-08T09:01:57+00:00",
-      "pub_ts": 1796720517,
-      "source": "สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "lang": "th",
-      "tag": "gov-edu",
-      "query": "\"ศธ.\" ประกาศ",
-      "summary": "ศธ. เชิดชูเกียรติ “ครูดีไม่มีอบายมุข” ปีที่ 15 มอบโล่ประกาศเกียรติคุณ 346 คน ยกย่องครูต้นแบบผู้ยึดมั่นคุณธรรม สร้างสถานศึกษาปลอดอบายมุข&nbsp;&nbsp;สำนักงานปลัดกระทรวงศึกษาธิการ",
-      "relevance": 165,
-      "audiences": [
-        "administrators"
-      ],
-      "title_th": "ศธ. เชิดชูเกียรติ “ครูดีไม่มีอบายมุข” ปีที่ 15 มอบโล่ประกาศเกียรติคุณ 346 คน ยกย่องครูต้นแบบผู้ยึดมั่นคุณธรรม สร้างสถานศึกษาปลอดอบายมุข - สำนักงานปลัดกระทรวงศึกษาธิการ"
-    },
-    {
-      "title": "เช็กได้เลย! สพฐ.ประกาศแล้วปฏิทินรับนักเรียนปี 70 เริ่มสมัคร จับสลาก-สอบ ประกาศผล รายงานตัว วันไหน - ข่าวสด",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VMUhWNzJsVVBLSnZOdjc0cGw4Z3BPOTdKT1VZNmhjTjN3cnE1SlRvQnMwNFZsWlBub1A1VzI5TTQ3dkZLSDlhZ190akxwTFAta1RkWnVKZjZjV29KOGF1YzBRcw?oc=5",
-      "pub_date": "2026-12-08T08:20:00+00:00",
-      "pub_ts": 1796718000,
-      "source": "ข่าวสด",
-      "lang": "th",
-      "tag": "gov-edu",
-      "query": "site:khaosod.co.th การศึกษา",
-      "summary": "เช็กได้เลย! สพฐ.ประกาศแล้วปฏิทินรับนักเรียนปี 70 เริ่มสมัคร จับสลาก-สอบ ประกาศผล รายงานตัว วันไหน&nbsp;&nbsp;ข่าวสด",
-      "relevance": 165,
-      "audiences": [
-        "administrators",
-        "students"
-      ],
-      "title_th": "เช็กได้เลย! สพฐ.ประกาศแล้วปฏิทินรับนักเรียนปี 70 เริ่มสมัคร จับสลาก-สอบ ประกาศผล รายงานตัว วันไหน - ข่าวสด"
-    },
-    {
-      "title": "สพฐ. ติดตามสถานการณ์ กรณีสารหนูเกินมาตรฐานในน้ำบาดาลร.ร.-น.ร.ถูกล่วงละเมิด - Matichon Online",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NQm5XMXU3ZTc1V2NFd2kzSktlMXlqd3F2emtmSG94Y3paenNtbk5TcWJ0OFpvdDhmNEYwc3IyMjRoUHhsaXJ2VGNRRy1Hbi1DSDZVZVpJNGw2RUxubUVYNGxUM3U1UQ?oc=5",
-      "pub_date": "2026-12-08T06:25:11+00:00",
-      "pub_ts": 1796711111,
-      "source": "Matichon Online",
-      "lang": "th",
-      "tag": "gov-edu",
-      "query": "site:matichon.co.th การศึกษา",
-      "summary": "สพฐ. ติดตามสถานการณ์ กรณีสารหนูเกินมาตรฐานในน้ำบาดาลร.ร.-น.ร.ถูกล่วงละเมิด&nbsp;&nbsp;Matichon Online",
-      "relevance": 165,
-      "audiences": [
-        "administrators"
-      ],
-      "title_th": "สพฐ. ติดตามสถานการณ์ กรณีสารหนูเกินมาตรฐานในน้ำบาดาลร.ร.-น.ร.ถูกล่วงละเมิด - Matichon Online"
     },
     {
       "title": "เซนต์คาเบรียลเปิดตัว “Saint Gabriel’s International” ต่อยอดความเป็นเลิศกว่า 100 ปี สู่การศึกษานานาชาติแห่งอนาคต - ผู้จัดการออนไลน์",
@@ -920,21 +924,21 @@
       "title_th": "ทักษิณพบเพื่อนเก่า สมัยเรียนมงฟอร์ตวิทยาลัย ย้อนวันวานมิตรภาพเหนียวแน่น - แนวหน้า"
     },
     {
-      "title": "“ทักษิณ” พบเพื่อนเก่าสมัยเรียนมงฟอร์ตวิทยาลัย ย้อนวันวานอบอุ่น มิตรภาพเหนียวแน่น - thairath.co.th",
+      "title": "“ทักษิณ” พบเพื่อนเก่าสมัยเรียนมงฟอร์ตวิทยาลัย ย้อนวันวานอบอุ่น มิตรภาพเหนียวแน่น - www.thairath.co.th",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXSDhrVjJKTDZFRVFpeUJMemNZTVhNOU9BTG5QVzBqOS1ZUTZnWHhpQXlRN0RyWkZ5Q0JSTUlQY0NMNV9yVjdUZW1pMWdfT2MxbTBpWFJjZGJJZ2c?oc=5",
       "pub_date": "2026-11-30T08:00:00+00:00",
       "pub_ts": 1796025600,
-      "source": "thairath.co.th",
+      "source": "www.thairath.co.th",
       "lang": "th",
       "tag": "thai-school",
       "query": "\"มงฟอร์ตวิทยาลัย\"",
-      "summary": "“ทักษิณ” พบเพื่อนเก่าสมัยเรียนมงฟอร์ตวิทยาลัย ย้อนวันวานอบอุ่น มิตรภาพเหนียวแน่น&nbsp;&nbsp;thairath.co.th",
+      "summary": "“ทักษิณ” พบเพื่อนเก่าสมัยเรียนมงฟอร์ตวิทยาลัย ย้อนวันวานอบอุ่น มิตรภาพเหนียวแน่น&nbsp;&nbsp;www.thairath.co.th",
       "relevance": 120,
       "audiences": [
         "edu-tech",
         "montfortian-family"
       ],
-      "title_th": "“ทักษิณ” พบเพื่อนเก่าสมัยเรียนมงฟอร์ตวิทยาลัย ย้อนวันวานอบอุ่น มิตรภาพเหนียวแน่น - thairath.co.th"
+      "title_th": "“ทักษิณ” พบเพื่อนเก่าสมัยเรียนมงฟอร์ตวิทยาลัย ย้อนวันวานอบอุ่น มิตรภาพเหนียวแน่น - www.thairath.co.th"
     },
     {
       "title": "คณะภราดาเซนต์คาเบรียลแห่งประเทศไทย จัดงาน มหกรรมวิชาการ FSG ACADEMIC EXPO 2026 ครบรอบ 125 ปี - ผู้จัดการออนไลน์",
@@ -978,7 +982,7 @@
       "source": "bangkokbiznews",
       "lang": "th",
       "tag": "thai-foundation",
-      "query": "\"มูลนิธิคณะเซนต์คาเบรียล\"",
+      "query": "\"คณะเซนต์คาเบรียล\"",
       "summary": "คณะภราดาเซนต์คาเบรียลแห่งประเทศไทย จัดมหกรรมวิชาการ FSG ACADEMIC EXPO 2026&nbsp;&nbsp;bangkokbiznews",
       "relevance": 170,
       "audiences": [
@@ -1053,22 +1057,6 @@
       "title_th": "Church takes a stand for the autonomy of Catholic schools in Bangladesh - AsiaNews"
     },
     {
-      "title": "One minute to midnight for Australian Catholic schools - ucanews.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ2JFa1pMcDBhQ2MzZEY0dUtyaWZwVDVZc2hRZHU4UGVoU0xENjJ4Y3RpMWZoaGFFYUFkQVJqWHM2cUhQYllqamJVNzNScGdPR3Y0Szg2NlBRc0NiemVNVy1JZnJMdG5iR05DZlMwQUdOQTZLay1HZXBVR0NkVlJWZ3lkVW5KWWhPWUtRdmxONkdWenQx0gGTAUFVX3lxTFA2ZmFPN1plaWZGTjA0eUNaNTJGYllMYzdHSzl3N1pOME5VanNqYXBHc2huc0Q5QWJrdTE1LXFGVk1QVndNQ3pQbV91SzlJR1A4eS1zeTVyWng3Rlk2d2ltaC11d01hSGdBVWxNZGlRbU4ydEpnNFQtWVFMNDFXMUVCYldUR2premdnVW1MbTJnTU90TQ?oc=5",
-      "pub_date": "2026-09-21T07:00:00+00:00",
-      "pub_ts": 1789974000,
-      "source": "ucanews.com",
-      "lang": "en",
-      "tag": "catholic-edu",
-      "query": "\"Catholic schools\" Asia",
-      "summary": "One minute to midnight for Australian Catholic schools&nbsp;&nbsp;ucanews.com",
-      "relevance": 160,
-      "audiences": [
-        "catholic-edu"
-      ],
-      "title_th": "One minute to midnight for Australian Catholic schools - ucanews.com"
-    },
-    {
       "title": "ประชุมที่ 3 ANTIQUA ET NOVA บอกอะไรกับนักการศึกษาคาทอลิก “สิ่งเก่า–สิ่งใหม่ และทิศทางคุณค่าการศึกษาคาทอลิกในโลกดิจิทัล” - สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย",
       "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOa21yQ0REOWtySmZidHRsN1ZHSnBTVVU0R1JoZTVQQXNsQU01S1JnSjQtbXNlOUFjbzlpTUZCSFUyVS1xOXVBSWRxZ3NxY3RELVR3c3JWQzduZ3c2dHh2OUxVTk1ENE16bF9ka1R0aE1UMTdIX1FHV1YzTGVLVk5Uek9fd0ZmekgweFlPV3VaejgxWjZDaUJTdVlaQV8xMzFCcUoyT0EwSThNTk1FSkVjM0pKbjlra096WkdoVDQ2TkI3TjdXV2NhQ2dMYkUtT0tKS2tXVWZZMF8yOHBxMmRvVDc1MnRKb0xiQUpoU1lyZjBMMGhmN1RCSW52TVo4bllQU0s0d0syOEFoeXRpRWVKRmVhT3F4alJuVDR1ZE5ET0hOanM1WHlLX200ekpsOGlWdmVKeW5WRFJ2OFN0M1VsLW5QZ3YwdEk?oc=5",
       "pub_date": "2026-09-17T19:41:09+00:00",
@@ -1086,37 +1074,20 @@
       "title_th": "ประชุมที่ 3 ANTIQUA ET NOVA บอกอะไรกับนักการศึกษาคาทอลิก “สิ่งเก่า–สิ่งใหม่ และทิศทางคุณค่าการศึกษาคาทอลิกในโลกดิจิทัล” - สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย"
     },
     {
-      "title": "สมเด็จพระอริยวงศาคตญาณ สมเด็จพระสังฆราช (ปลด):วารสารกัลยาณมิตร - DMC.tv",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qRFRXR2R5M2JZaWtnX3F3U0o2RjJ3QUZHbjJOSFc1cjRNSjNiWjRaMHZPQndwNEhydjllZldjNzRTVHhPMEE1YWRSRQ?oc=5",
-      "pub_date": "2026-09-12T07:00:00+00:00",
-      "pub_ts": 1789196400,
-      "source": "DMC.tv",
+      "title": "ขอเรียนเชิญครูต่างชาติ/ครูชาวไทย ในโรงเรียนคาทอลิก เข้าร่วม การอบรมออนไลน์ผ่านระบบ Zoom - สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTXVYX2N5T0hOdlcyU3FpdTFDUzNQLXkxT1ZLaEluRnpodk5USWxvZmg3djVNOUxfSW5jWU12R2dabVlScnVNeVNNVnZCTkc3eEtWZnRsR2JYamx1Sm11RWUzdzFCdEVEMUREam9pekFrMGd6RWdqVHpxeHZRREFWUTBjRWo5VVdFTW5HYnNBeVRQSzZVWVQ3bF85NGxwOU9NbkVudURpZkxMNEJtbTNrTkVqa1VfLWdPdjYzQnNkYVFsU3p3U2d6VGRDZXJ0T2l4XzJ1UkxBMnFBTGFydFduSm9ucElXYmNlek00MHlqWUg2X3Z3QmQzS2Izb0FUbEJtSEdQOG1n?oc=5",
+      "pub_date": "2026-09-15T07:00:00+00:00",
+      "pub_ts": 1789455600,
+      "source": "สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย",
       "lang": "th",
       "tag": "catholic-edu",
-      "query": "\"พระสังฆราช\" \"การศึกษา\"",
-      "summary": "สมเด็จพระอริยวงศาคตญาณ สมเด็จพระสังฆราช (ปลด):วารสารกัลยาณมิตร&nbsp;&nbsp;DMC.tv",
+      "query": "site:catholic-education.or.th",
+      "summary": "ขอเรียนเชิญครูต่างชาติ/ครูชาวไทย ในโรงเรียนคาทอลิก เข้าร่วม การอบรมออนไลน์ผ่านระบบ Zoom&nbsp;&nbsp;สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย",
       "relevance": 160,
       "audiences": [
         "catholic-edu"
       ],
-      "title_th": "สมเด็จพระอริยวงศาคตญาณ สมเด็จพระสังฆราช (ปลด):วารสารกัลยาณมิตร - DMC.tv"
-    },
-    {
-      "title": "สถานเอกอัครสมณทูตนครรัฐวาติกันประจำประเทศไทย ร่วมกับ สภาประมุขบาทหลวงโรมันคาทอลิกแห่งประเทศไทย จัดการแถลงข่าวการแสดงดนตรีศักดิ์สิทธิ์ 'A Royal Requiem: Music in Memory and Prayers' - แนวหน้า",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPdXZSejZERVo4ZzZxelVjWURQd09PbnpFNk10WlRBQ0djYzRfYWFSb3FycTZqTjl5Sy1ManZOdEtma2REWl8tRDlyVlp3Smc?oc=5",
-      "pub_date": "2026-10-27T07:00:00+00:00",
-      "pub_ts": 1793084400,
-      "source": "แนวหน้า",
-      "lang": "th",
-      "tag": "catholic-media",
-      "query": "\"สภาประมุขบาทหลวง\" คาทอลิก",
-      "summary": "สถานเอกอัครสมณทูตนครรัฐวาติกันประจำประเทศไทย ร่วมกับ สภาประมุขบาทหลวงโรมันคาทอลิกแห่งประเทศไทย จัดการแถลงข่าวการแสดงดนตรีศักดิ์สิทธิ์ 'A Royal Requiem: Music in Memory and Prayers'&nbsp;&nbsp;แนวหน้า",
-      "relevance": 157,
-      "audiences": [
-        "catholic-edu",
-        "catholic-media"
-      ],
-      "title_th": "สถานเอกอัครสมณทูตนครรัฐวาติกันประจำประเทศไทย ร่วมกับ สภาประมุขบาทหลวงโรมันคาทอลิกแห่งประเทศไทย จัดการแถลงข่าวการแสดงดนตรีศักดิ์สิทธิ์ 'A Royal Requiem: Music in Memory and Prayers' - แนวหน้า"
+      "title_th": "ขอเรียนเชิญครูต่างชาติ/ครูชาวไทย ในโรงเรียนคาทอลิก เข้าร่วม การอบรมออนไลน์ผ่านระบบ Zoom - สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย"
     },
     {
       "title": "สมาพันธ์สมาคมศิษย์เก่าเซนต์คาเบรียล ร่วมวางพวงมาลาถวายราชสักการะ รัชกาลที่9 - ผู้จัดการออนไลน์",
@@ -1186,8 +1157,8 @@
     {
       "title": "Sr Marie-Anna Leclair - https://necrologie.cn2i.ca/",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRlBqTFktUzR5SnBqajVPdnR3bDZPNFJmTWJVdVl4eVdFQkJmQThnR1hoM1RCTUJ6YUh1TG12aUloOGg3djhHRmhNbDhlamREbkI1VG5zS29aT3NkZ0NQZGQ0MVdWS1A0UWRVSFg1QUNjdmRaeXkxaldHd2g1OEVtVnc0eXlHcVRo?oc=5",
-      "pub_date": "2026-11-07T08:00:00+00:00",
-      "pub_ts": 1794038400,
+      "pub_date": "2026-11-07T00:03:30+00:00",
+      "pub_ts": 1794009810,
       "source": "https://necrologie.cn2i.ca/",
       "lang": "fr",
       "tag": "fdls-sisters",
@@ -1355,6 +1326,23 @@
       "title_th": "(ศธจ.เพชรบูรณ์) จัด“ประชุมสมาคมโรงเรียนเอกชนจังหวัดเพชรบูรณ์ ครั้งที่ 6/2569” - สำนักงานปลัดกระทรวงศึกษาธิการ"
     },
     {
+      "title": "ม.ศรีปทุม ผลงานโดดเด่น! คว้า 15 รางวัลบุคลากร–นักศึกษาดีเด่น และทุนการศึกษา จาก สสอท. ปี 2569 ตอกย้ำความเป็นเลิศรอบด้าน - Sripatum University",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOQlUwSXhUckwzQTgxZFlpRHlzWFVIbXYyMXZTWVNOOXFOeVZpM21TNjBaXy1KYnlnZUMxQk51X19iWGFzakMxZUotVlRyTEd5ZFBuMlp4cE1XbXV5RnVnRWZBbHRRcnFKZ2NMSUtRS0dmMTRSWTFEeTB1c1RiRERUQ0R3anVRWWlQMS0zSkQ5Mk5lLWVTeVdDaXdVSVM0SWI4eEZVUE5FT21XN2hhSldNeGNhT1R4UEw1MXFOU19pcU1yNGxpM002QTJRRFZYY0Q5WTBERjBEYkoyNTdpTWV2Ui1NZmJXalptelA3Rllpd3drWjRkREtoOFIyRWJCQTJ5M0xQTnhlVldSbHc0eVF3cnJXdFJkRTZTdzRkMHI2d1l5ZkZlRGNsc2wxVWFmMUFFYmhMeF93ZUpMVW9Ud3JtSzV0SkFOWU5Oc1E?oc=5",
+      "pub_date": "2026-11-06T04:58:28+00:00",
+      "pub_ts": 1793941108,
+      "source": "Sripatum University",
+      "lang": "th",
+      "tag": "private-edu",
+      "query": "\"สสอท.\"",
+      "summary": "ม.ศรีปทุม ผลงานโดดเด่น! คว้า 15 รางวัลบุคลากร–นักศึกษาดีเด่น และทุนการศึกษา จาก สสอท. ปี 2569 ตอกย้ำความเป็นเลิศรอบด้าน&nbsp;&nbsp;Sripatum University",
+      "relevance": 145,
+      "audiences": [
+        "private-edu",
+        "students"
+      ],
+      "title_th": "ม.ศรีปทุม ผลงานโดดเด่น! คว้า 15 รางวัลบุคลากร–นักศึกษาดีเด่น และทุนการศึกษา จาก สสอท. ปี 2569 ตอกย้ำความเป็นเลิศรอบด้าน - Sripatum University"
+    },
+    {
       "title": "Pakistan Archbishop Urges Catholic Students to Aim for Leadership in Public Service - Radio Veritas Asia",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQTBUNUd5bDc3cDhPOVpLdnlidnBvQWFxVFNkSXJqNy1USmQ0ZGp0c1Uzb01tSEs2TzRwcTkyVllYRWtqTlh2UmhUbEJXQzk0bjJZekw3UHJ2OUltQUs1czA3QV9mckhFMzR4bmVwRWRiNzRFamZ0WHBkcWdFcThzZWhBWnB6SXo0Vi1LZUlpb3JaVHhndHdGMDVMWFAzTEE2MnB3cWREZktNVWs?oc=5",
       "pub_date": "2026-11-03T08:00:00+00:00",
@@ -1389,6 +1377,22 @@
       "title_th": "“สกลธี”จี้ ศธ.ปลดล็อกสิทธิรักษาครูเอกชน 2 แสนคน ชงเลือกบัตรทองได้ - Thansettakij"
     },
     {
+      "title": "“สกลธี” จี้ ศธ. ปลดล็อกสิทธิรักษาครูเอกชน 2 แสนคน - posttoday",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WRUd1S0ZlZUtkN0M5NlhPYXVtd0hGaFN6RVV6aTRNMjg4LWVNbVJjaEd0cXZkZlFZUjh6bldGblB0c1RfaUNVWGR6eldLa3JSV3M3OE5R?oc=5",
+      "pub_date": "2026-10-28T07:00:00+00:00",
+      "pub_ts": 1793170800,
+      "source": "posttoday",
+      "lang": "th",
+      "tag": "private-edu",
+      "query": "\"โรงเรียนเอกชน\"",
+      "summary": "“สกลธี” จี้ ศธ. ปลดล็อกสิทธิรักษาครูเอกชน 2 แสนคน&nbsp;&nbsp;posttoday",
+      "relevance": 145,
+      "audiences": [
+        "administrators"
+      ],
+      "title_th": "“สกลธี” จี้ ศธ. ปลดล็อกสิทธิรักษาครูเอกชน 2 แสนคน - posttoday"
+    },
+    {
       "title": "Pope Leo XIV advances sainthood causes of six Catholics - Angelus News",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CWjI5V0M1YjdKX214WjVKbWhqcGxQSzFtcGNRVVZJcjNvaXJsR3FuQ3ZRRXFqRXNwR2JwVDFBbHd0LVB6MVhMRDBkbnBhMldpRUpoaXRWS2h1emNxalBYN1p4TzVITk9HaXd0Z0t0ZDY?oc=5",
       "pub_date": "2026-10-26T07:00:00+00:00",
@@ -1421,6 +1425,23 @@
         "montfortian-family"
       ],
       "title_th": "Pope Leo recognises heroic virtues of six new Venerables - Vatican News"
+    },
+    {
+      "title": "(ศธจ.เพชรบูรณ์) จัด“ประชุมสมาคมโรงเรียนเอกชนจังหวัดเพชรบูรณ์ ครั้งที่ 5/2569” - สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNN0o1WF83S0hfQ25LWHhWNmFaY3FIalJKSVJreHg1OTA1SXhFdUY1VHlUeF93T2xiZzhIa2x2anJTT2Z1ZmY3TDF3ZVU4QXRTSGZJX19Bd1Rwd2FOaVd5UXFzNEhXWmFGVWZjQ05KblNINE9QQmhKWTlQLU41VEVYc1pUUHlSTE9RdkpGai1MTHU5OWRaX3AtYklYNGZVaml5eEJWaEdVV29NRXhZTXBHRHRSZ21DOERfd0wxYWNZUmtzZHFHSnlaS1J2SDBUcDFIdl9zTUxhRGhWMy1WbnFtRUdYUkYwcUdyRnowdDhSdDhpdmI0bnZRNEJoRW5CZjR4cWJVWktHeWtGZ2I2TkZiTDc2Q25TcVBkLWQ5OW84QThNdDYyOHRNSlJicWRoNVd6Y25z?oc=5",
+      "pub_date": "2026-10-22T07:00:00+00:00",
+      "pub_ts": 1792652400,
+      "source": "สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "lang": "th",
+      "tag": "private-edu",
+      "query": "\"โรงเรียนเอกชน\"",
+      "summary": "(ศธจ.เพชรบูรณ์) จัด“ประชุมสมาคมโรงเรียนเอกชนจังหวัดเพชรบูรณ์ ครั้งที่ 5/2569”&nbsp;&nbsp;สำนักงานปลัดกระทรวงศึกษาธิการ",
+      "relevance": 145,
+      "audiences": [
+        "administrators",
+        "private-edu"
+      ],
+      "title_th": "(ศธจ.เพชรบูรณ์) จัด“ประชุมสมาคมโรงเรียนเอกชนจังหวัดเพชรบูรณ์ ครั้งที่ 5/2569” - สำนักงานปลัดกระทรวงศึกษาธิการ"
     },
     {
       "title": "Ibyihariye kuri E.S St Louis de Montfort, ishuri ryatangiriye mu nyubako za Rudahigwa ryareze abasaga 7000 - IGIHE",
@@ -1489,24 +1510,6 @@
         "montfortian-family"
       ],
       "title_th": "MALAWI: Pope Leo XIV Blesses Family Linked to Malawi’s first Catholic Missionaries - AMECEA"
-    },
-    {
-      "title": "Thai Catholic missionaries mark decade of service to migrant workers in Taiwan - Herald Malaysia Online",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMk1PNFRaQkwtWlpsWkxKNllOcmIwOElEdlRSUWlzMVBEMHc4ZDVaWW9wLUhTRGVHVjJvQkpjRHBuTFlGaUl4ZXNVYThVZW9IN2pYRTBLN19kT1E3UnVUVTQxUTVIQnh0eDZXY0hTRHI3cDdnQU5RTlpxWmFnT3RVTHVIUThEbVhINGNFR2xtMUlSVWZJbUJWMEhQdnNrUXNhWkE2bWViS19pVVRlR2NyYm9laWEzSHV5Wmw2UUhlbw?oc=5",
-      "pub_date": "2026-11-06T07:10:05+00:00",
-      "pub_ts": 1793949005,
-      "source": "Herald Malaysia Online",
-      "lang": "en",
-      "tag": "catholic-media",
-      "query": "\"Catholic Bishops Conference of Thailand\"",
-      "summary": "Thai Catholic missionaries mark decade of service to migrant workers in Taiwan&nbsp;&nbsp;Herald Malaysia Online",
-      "relevance": 142,
-      "audiences": [
-        "catholic-edu",
-        "catholic-media",
-        "edu-tech"
-      ],
-      "title_th": "Thai Catholic missionaries mark decade of service to migrant workers in Taiwan - Herald Malaysia Online"
     },
     {
       "title": "125 ปีแห่งปัญญา! เซนต์คาเบรียลผนึกกำลัง 16 สถาบัน จัดฉลองยิ่งใหญ่ มุ่งสร้างเยาวชน 'ความรู้คู่คุณธรรม' - แนวหน้า",
@@ -1593,22 +1596,6 @@
       "title_th": "St. John Paul showed how to face suffering by embracing God, Mary - Arlington Catholic Herald"
     },
     {
-      "title": "ขอบคุณพระเจ้าสำหรับงานประชุมสัมมนาสภาการศึกษาคาทอลิกคาอลิกฯ ครั้งที่ 55 . - สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNeDdRVUtlS0NoUTFQRUl4ZWVQUTFya3VnZm02dGh1M3k2NElHSUJNZzZsSWQ4VWNTa1Jsd1JaOFNFQmQzVTNJVlJSOGpCVHNGeUZiYmhiU0NUYS1uTVpwNUFMMHRGcnR2N1RJU3dxNVV4Q1JlYlVmNTVvcXJUU1RUa1p0WldQN2UzYm9DQ0owRjhzUWxjUVpSWjdDVFdlYThFNVJWNXNSZm1Ndjc3cjNNV2p1MDdqYTRjWlhUdW5fZDc2aE9QSzd0aHhfZUxNRllseUw3N0NIWHdIZEhVN1lGVEl3eFZmLUJ5QXJOUGZwUVM4OTVORnhDbFdxMEhuYkhGMW8zN1Bn?oc=5",
-      "pub_date": "2026-08-24T07:00:00+00:00",
-      "pub_ts": 1787554800,
-      "source": "สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย",
-      "lang": "th",
-      "tag": "catholic-edu",
-      "query": "site:catholic-education.or.th",
-      "summary": "ขอบคุณพระเจ้าสำหรับงานประชุมสัมมนาสภาการศึกษาคาทอลิกคาอลิกฯ ครั้งที่ 55 .&nbsp;&nbsp;สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย",
-      "relevance": 150,
-      "audiences": [
-        "catholic-edu"
-      ],
-      "title_th": "ขอบคุณพระเจ้าสำหรับงานประชุมสัมมนาสภาการศึกษาคาทอลิกคาอลิกฯ ครั้งที่ 55 . - สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย"
-    },
-    {
       "title": "‘สภาการศึกษาคาทอลิกฯ’ จับมือพว. พัฒนานวัตกรรมครูสู่นักเรียน หนุน ‘Active Learning’ - เดลินิวส์",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rVnk3OVVwYkRGSjBlSDJHMEFReUhOU2x0aHcxWTBSTlhhWUVQWDhpYm9uYkljQWl1b0JhS205UHFEMTlhOFVRU29pUUl5X3lIOElB?oc=5",
       "pub_date": "2026-08-17T07:00:00+00:00",
@@ -1625,6 +1612,22 @@
         "students"
       ],
       "title_th": "‘สภาการศึกษาคาทอลิกฯ’ จับมือพว. พัฒนานวัตกรรมครูสู่นักเรียน หนุน ‘Active Learning’ - เดลินิวส์"
+    },
+    {
+      "title": "สภาการศึกษาคาทอลิกฯ ขอเชิญเข้าร่วมประชุมสัมมนาสภาการศึกษาคาทอลิกแห่งประเทศไทย ครั้งที่ 55 ประจำปีการศึกษา 2569 - สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPVUVHR3NyQW9QajB4NUFGTWJYRDV3eVlqV0lnX0JYNXd1V2dJMGdoMkVwc1BkTGlqZVNYaERUNnZXdGZ0ejF2YWRwZE4wcHNaOExGT1gyYmlNRWkwdDM4U3pnQXk5NmxTaTBjSy1hdWw4Y1hvdjlmeVI0WHZkWHVGN1JzcDdoMWtJRE9HTEpLcXF6c0RPby1kbXAtako4YV9LVEZwNTFNdldRWl9tcEZDN3Fta1dDdnc0SnZ5bmxsUk1tQTdPd0l2aGR6RVpDb3B0amZnNFdQWER3ZkhBRXVxdXc1bWsxTVhOWEp0R0JBUGJfYm5mSHQ3dUtNcXFFWFU0d1l2VWpJTU1HNTloNjc2VFgwdF8zd1U2eG11RzdILXhOMEluTm1teWY1S1gxZkIwc0FZdTZfVWNIWDN0TGZQX0xJNFRLQQ?oc=5",
+      "pub_date": "2026-06-24T20:33:57+00:00",
+      "pub_ts": 1782333237,
+      "source": "สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย",
+      "lang": "th",
+      "tag": "catholic-edu",
+      "query": "site:catholic-education.or.th",
+      "summary": "สภาการศึกษาคาทอลิกฯ ขอเชิญเข้าร่วมประชุมสัมมนาสภาการศึกษาคาทอลิกแห่งประเทศไทย ครั้งที่ 55 ประจำปีการศึกษา 2569&nbsp;&nbsp;สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย",
+      "relevance": 150,
+      "audiences": [
+        "catholic-edu"
+      ],
+      "title_th": "สภาการศึกษาคาทอลิกฯ ขอเชิญเข้าร่วมประชุมสัมมนาสภาการศึกษาคาทอลิกแห่งประเทศไทย ครั้งที่ 55 ประจำปีการศึกษา 2569 - สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย"
     },
     {
       "title": "ประชุมสัมมนาสภาการศึกษาคาทอลิกแห่งประเทศไทย ครั้งที่ 55 - สภา การ ศึกษา คาทอลิก แห่ง ประเทศไทย",
@@ -1779,21 +1782,21 @@
       "title_th": "Pope recognizes martyrdom of 49 Spaniards during civil war - Vatican News"
     },
     {
-      "title": "Using new path to sainthood, Spaniard who saved drowning kids in Ecuador now “venerable” - Aleteia EN",
+      "title": "Using new path to sainthood, Spaniard who saved drowning kids in Ecuador now “venerable” - aleteia.org",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdE1sRkZ0d2JaT0E3dnE4S3hlcEItUG1Qb1hEemdvRXAzUmh2dThoZGNhd1BsSHpJbHJWc2hJTVBkZmJGOUxxc1VCZ05ia1hPa2lHc2JzaHpuTWxXd3BBR0NIR1hmMXBmckdEakt2cElnX2hfUjNiY2pMS2NXamM0T1JTWDhOb1ZqaFloSENSQzBxRGs?oc=5",
       "pub_date": "2026-04-27T07:00:00+00:00",
       "pub_ts": 1777273200,
-      "source": "Aleteia EN",
+      "source": "aleteia.org",
       "lang": "en",
       "tag": "sg-brothers",
       "query": "\"Stanislao Ortega\"",
-      "summary": "Using new path to sainthood, Spaniard who saved drowning kids in Ecuador now “venerable”&nbsp;&nbsp;Aleteia EN",
+      "summary": "Using new path to sainthood, Spaniard who saved drowning kids in Ecuador now “venerable”&nbsp;&nbsp;aleteia.org",
       "relevance": 110,
       "audiences": [
         "edu-tech",
         "montfortian-family"
       ],
-      "title_th": "Using new path to sainthood, Spaniard who saved drowning kids in Ecuador now “venerable” - Aleteia EN"
+      "title_th": "Using new path to sainthood, Spaniard who saved drowning kids in Ecuador now “venerable” - aleteia.org"
     },
     {
       "title": "The Pope recognizes 50 Spanish martyrs from the 1936 religious persecution - Infovaticana.com",
